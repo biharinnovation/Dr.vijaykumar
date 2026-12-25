@@ -74,26 +74,25 @@
     const mins = hour * 60 + minute;
 
     if (day === 'Sun') {
-      return { open: false, label: 'Closed Today · Opens Mon 9 AM' };
+      return { open: false, label: 'Closed Today · Opens Mon 10 AM' };
     }
 
-    const openMins = 9 * 60; // 9:00 AM
-    const closeMins = day === 'Sat' ? 18 * 60 : 19 * 60; // 6 PM Sat, 7 PM Mon-Fri
-    const closeLabel = day === 'Sat' ? '6 PM' : '7 PM';
+    const openMins = 10 * 60; // 10:00 AM
+    const closeMins = 18 * 60; // 6:00 PM (Mon-Sat)
 
     if (mins >= openMins && mins < closeMins) {
-      return { open: true, label: `Open Now · Closes ${closeLabel}` };
+      return { open: true, label: 'Open Now · Closes 6 PM' };
     }
 
     if (mins < openMins) {
-      return { open: false, label: 'Closed Now · Opens 9 AM Today' };
+      return { open: false, label: 'Closed Now · Opens 10 AM Today' };
     }
 
     if (day === 'Sat') {
-      return { open: false, label: 'Closed Now · Opens Mon 9 AM' };
+      return { open: false, label: 'Closed Now · Opens Mon 10 AM' };
     }
 
-    return { open: false, label: 'Closed Now · Opens 9 AM Tomorrow' };
+    return { open: false, label: 'Closed Now · Opens 10 AM Tomorrow' };
   }
 
   function updateStatusBadges() {
