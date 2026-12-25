@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dr. Vijay Kumar (Kumar Clinic) | Best Diabetologist &amp; Cardiologist in Hajipur</title>
   <meta name="description" content="Consult Dr. Vijay Kumar at Kumar Clinic, SDO Road, Hajipur, Bihar. Certified by Royal College of Physicians, UK. Specialist in Diabetes Management, Cardiac &amp; Blood Pressure Care, Chest &amp; Pulmonary Care, ECG &amp; General Medicine. Rated 4.4★ (40 Google reviews). Call +91 91355 34991." />
-  <meta name="keywords" content="Best Diabetologist in Hajipur, Best Cardiologist in Hajipur, Dr Vijay Kumar Hajipur, Kumar Clinic Hajipur, General Physician Hajipur, Pulmonologist Hajipur, ECG Clinic Hajipur, Sugar Doctor Hajipur, Blood Pressure Doctor Hajipur, SDO Road Hajipur Clinic" />
+  <meta name="keywords" content="Best Diabetologist in Hajipur, Best Cardiologist in Hajipur, Dr Vijay Kumar Hajipur, Kumar Clinic Hajipur, General Physician Hajipur, Pulmonologist Hajipur, ECG Clinic Hajipur, Sugar Doctor Hajipur, Blood Pressure Doctor Hajipur, SDO Road Hajipur Clinic, free health camp Hajipur, free PFT camp, free thyroid test, free sugar/HbA1c camp, liver fibroscan camp Hajipur" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0A192F" />
 
@@ -32,7 +32,8 @@
   <link rel="icon" type="image/png" href="assets/images/logo.png" />
   <link rel="apple-touch-icon" href="assets/images/logo.png" />
 
-  <!-- Fonts: Playfair Display (Luxury Editorial Serif) + Plus Jakarta Sans (Clean Medical Sans) -->
+  <!-- Preload Critical Hero Image & Fonts -->
+  <link rel="preload" as="image" href="assets/images/dr-vijay-kumar-portrait.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -202,6 +203,7 @@
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
         <a href="#about" class="navbar__link">About</a>
         <a href="#services" class="navbar__link">Services</a>
+        <a href="#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
         <a href="#timings" class="navbar__link">Timings</a>
         <a href="#reviews" class="navbar__link">Reviews</a>
         <a href="#location" class="navbar__link">Location</a>
@@ -274,11 +276,25 @@
             </svg>
             Appointment required · Calls answered during clinic hours (Mon–Sat)
           </p>
+
+          <!-- Free Camps Hero Announcement Strip -->
+          <div class="hero-camp-strip" role="region" aria-label="Free Frequent Health Camps Announcement">
+            <div class="hero-camp-strip__body">
+              <span class="hero-camp-strip__badge">FREE</span>
+              <p class="hero-camp-strip__text">
+                <strong>Free Frequent Health Camps</strong> — PFT, Thyroid, Sugar, HbA1c, Liver Fibroscan &amp; Diet Counselling
+              </p>
+            </div>
+            <div class="hero-camp-strip__actions">
+              <a href="tel:+919135534991" class="mini-btn mini-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Health%20Camps%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="mini-btn mini-btn--wa">WhatsApp</a>
+            </div>
+          </div>
         </div>
 
         <div class="hero__visual" data-reveal data-delay="120">
           <div class="hero__portrait-frame">
-            <img src="assets/images/dr-vijay-kumar-portrait.jpg" alt="Dr. Vijay Kumar at Kumar Clinic, Hajipur" class="hero__portrait-img" loading="eager" />
+            <img src="assets/images/dr-vijay-kumar-portrait.jpg" alt="Dr. Vijay Kumar at Kumar Clinic, Hajipur" class="hero__portrait-img" loading="eager" fetchpriority="high" decoding="async" />
             <div class="hero__glass-card">
               <div class="status-pill" id="liveStatusHero">
                 <span class="status-dot"></span>
@@ -508,6 +524,174 @@
               <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mini-btn mini-btn--wa">WhatsApp</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5B: FREE FREQUENT HEALTH CAMPS
+    ========================================================= -->
+    <section class="section section--camps" id="free-camps" aria-label="Free Health Camp Hajipur - PFT, Thyroid, Sugar, HbA1c, Liver Fibroscan and Diet Counselling">
+      <div class="camps__bg-glow" aria-hidden="true"></div>
+      <div class="container camps__container">
+        <div class="section__header camps__header" data-reveal>
+          <div class="camps__ribbon" aria-label="Free Health Camps">
+            <span class="camps__ribbon-badge">FREE</span>
+            <span class="camps__ribbon-text">Community Preventive Healthcare · Hajipur</span>
+          </div>
+          <h2 class="section__title section__title--light">Free Frequent Health Camps</h2>
+          <p class="section__subtitle camps__subtitle">
+            Kumar Clinic par samay-samay par muft jaanch aur counselling camps lagte hain — agli camp ki date jaanne ke liye call ya WhatsApp karein.
+          </p>
+        </div>
+
+        <div class="camps-grid">
+          <!-- Camp 1: PFT -->
+          <article class="camp-card" data-reveal>
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free PFT Camp Lung Function Test Icon">
+                  <path d="M12 3v9m0 0c-2.5 0-4.5 1.5-5.5 3.5S5 19.5 7 21c1.5 1 3 0 3.5-2M12 12c2.5 0 4.5 1.5 5.5 3.5S19 19.5 17 21c-1.5 1-3 0-3.5-2"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">PFT (Pulmonary Function Test)</h3>
+            <p class="camp-card__desc">
+              Saans aur phaphde (lungs) ki jaanch — asthma, COPD aur purani khansi walon ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20PFT%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Camp 2: Thyroid Test Camp -->
+          <article class="camp-card" data-reveal data-delay="60">
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free Thyroid Test Camp Icon">
+                  <path d="M12 6c-2.2 0-4.5-1.5-6 1-1.5 2.5-.5 6 2 7 1.5.6 3 .2 4-1 1 1.2 2.5 1.6 4 1 2.5-1 3.5-4.5 2-7-1.5-2.5-3.8-1-6-1z"/>
+                  <path d="M12 3v18"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">Thyroid Test Camp</h3>
+            <p class="camp-card__desc">
+              Thyroid ki jaanch — wazan badhna/ghatna, thakan aur baal jhadna jaise lakshanon ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Thyroid%20Test%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Camp 3: Blood Sugar Test Camp -->
+          <article class="camp-card" data-reveal data-delay="120">
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free Blood Sugar Test Camp Icon">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                  <path d="M12 11v4m-2-2h4"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">Blood Sugar Test Camp</h3>
+            <p class="camp-card__desc">
+              Sugar ki jaanch — diabetes patients aur sugar ke risk walon ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Blood%20Sugar%20Test%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Camp 4: HbA1c Test Camp -->
+          <article class="camp-card" data-reveal>
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free HbA1c Test Camp Icon">
+                  <path d="M9 3h6l1 4H8l1-4z"/><rect x="6" y="7" width="12" height="14" rx="2"/><path d="M9 13h6m-3-3v6"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">HbA1c Test Camp</h3>
+            <p class="camp-card__desc">
+              Pichhle 3 mahine ki average sugar ki jaanch — diabetes control check karne ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20HbA1c%20Test%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Camp 5: Fibroscan of Liver -->
+          <article class="camp-card" data-reveal data-delay="60">
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free Liver Fibroscan Camp Hajipur Icon">
+                  <path d="M4 10c0-3.5 3-6 7.5-6 3.5 0 8.5 1.5 8.5 5 0 3-3 4.5-6.5 4.5-2 0-3.5 1-4.5 2.5-1 1.5-2.5 2-3.5 1.5C4 16.5 4 13 4 10z"/>
+                  <path d="M8 10h6"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">Fibroscan of Liver</h3>
+            <p class="camp-card__desc">
+              Liver ki jaanch — fatty liver aur liver ki sehat jaanne ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Liver%20Fibroscan%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Camp 6: Diet Counselling -->
+          <article class="camp-card" data-reveal data-delay="120">
+            <div class="camp-card__top">
+              <div class="camp-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Free Diet Counselling Camp Icon">
+                  <path d="M12 21a8 8 0 0 0 8-8H4a8 8 0 0 0 8 8z"/>
+                  <path d="M7 10c0-3 2-5 5-5s5 2 5 5"/>
+                  <path d="M12 3v2"/>
+                </svg>
+              </div>
+              <span class="camp-tag">FREE CAMP</span>
+            </div>
+            <h3 class="camp-card__title">Diet Counselling</h3>
+            <p class="camp-card__desc">
+              Trained counsellor ke saath sahi khaan-paan ki salah — diabetes, BP, thyroid aur wazan ke patients ke liye.
+            </p>
+            <div class="camp-card__cta">
+              <a href="tel:+919135534991" class="camp-btn camp-btn--call">Call: 91355 34991</a>
+              <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Diet%20Counselling%20Camp%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="camp-btn camp-btn--wa">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 7th Wide Card / Strip -->
+        <div class="camps-more-card" data-reveal data-delay="100">
+          <div class="camps-more-card__content">
+            <span class="camp-tag camp-tag--gold">FREE · SAMAY-SAMAY PAR</span>
+            <h3 class="camps-more-card__title">&hellip;aur bhi kai free health camps samay-samay par lagte hain.</h3>
+            <p class="camps-more-card__desc">
+              Agli camp ki date aur jaankari ke liye clinic hours mein call ya WhatsApp par sampark karein.
+            </p>
+          </div>
+          <div class="camps-more-card__actions">
+            <a href="tel:+919135534991" class="btn btn--gold">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call: 91355 34991</span>
+            </a>
+            <a href="https://wa.me/919135534991?text=Namaste%2C%20mujhe%20Kumar%20Clinic%20ke%20Free%20Health%20Camps%20ki%20agli%20date%20jaanni%20hai." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
+              <span>WhatsApp</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -838,8 +1022,9 @@
 
           <div class="location-map" data-reveal data-delay="120">
             <iframe
+              id="clinicMapIframe"
               title="Kumar Clinic Location Map — Dr Vijay Kumar (Kumar Clinic), Hajipur"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1089.631722226758!2d85.20448092735968!3d25.690065149902605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5dc2b91b1a93%3A0xaec665af829fe3ac!2sDr%20Vijay%20Kumar%20(Kumar%20Clinic)!5e1!3m2!1sen!2sin!4v1798206283130!5m2!1sen!2sin"
+              data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1089.631722226758!2d85.20448092735968!3d25.690065149902605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5dc2b91b1a93%3A0xaec665af829fe3ac!2sDr%20Vijay%20Kumar%20(Kumar%20Clinic)!5e1!3m2!1sen!2sin!4v1798206283130!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style="border:0;"
@@ -922,10 +1107,14 @@
     </div>
 
     <div class="container footer__bottom">
-      <p>&copy; <span id="currentYear"></span> Kumar Clinic — Dr. Vijay Kumar, Hajipur. All rights reserved.</p>
+      <div class="footer__bottom-meta">
+        <p>&copy; <span id="currentYear"></span> Kumar Clinic — Dr. Vijay Kumar, Hajipur. All rights reserved.</p>
+        <p class="footer__credit">Designed and Developed by <a href="https://biharinnovation.com" target="_blank" rel="noopener noreferrer">Bihar Innovation</a></p>
+      </div>
       <div class="footer__nav">
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#free-camps">Free Camps</a>
         <a href="#timings">Timings</a>
         <a href="#reviews">Reviews</a>
         <a href="#location">Location</a>

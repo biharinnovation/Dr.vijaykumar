@@ -121,3 +121,30 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 })();
+
+  /* 6. Lazy-hydrate Google Maps Iframe for Fast Initial Page Load */
+  const mapIframe = document.getElementById('clinicMapIframe');
+  if (mapIframe && mapIframe.dataset.src) {
+    const loadMap = () => {
+      if (!mapIframe.src) {
+        mapIframe.src = mapIframe.dataset.src;
+      }
+    };
+
+    if ('IntersectionObserver' in window) {
+      const mapObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              loadMap();
+              mapObserver.disconnect();
+            }
+          });
+        },
+        { rootMargin: '600px 0px' }
+      );
+      mapObserver.observe(mapIframe);
+    } else {
+      loadMap();
+    }
+  }
