@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drvijaykumar.vercel.app/sitemap.xml
