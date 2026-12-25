@@ -15,8 +15,11 @@
   <meta name="geo.position" content="25.6900651;85.2054043" />
   <meta name="ICBM" content="25.6900651, 85.2054043" />
 
+  <link rel="canonical" href="https://drvijaykumar.vercel.app/" />
+
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://drvijaykumar.vercel.app/" />
   <meta property="og:title" content="Dr. Vijay Kumar (Kumar Clinic) | Best Diabetologist &amp; Cardiologist in Hajipur" />
   <meta property="og:description" content="Certified by Royal College of Physicians, UK. Specialist care in Diabetes, Cardiology, Blood Pressure, Pulmonary Care, ECG &amp; Thyroid Disorders at SDO Road, Hajipur. Call +91 91355 34991." />
   <meta property="og:image" content="assets/images/dr-vijay-kumar-portrait.jpg" />
@@ -42,238 +45,393 @@
 
   <!-- Structured Data: Physician & MedicalClinic -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["MedicalClinic", "Physician"],
-        "@id": "#kumar-clinic",
-        "name": "Dr. Vijay Kumar - Kumar Clinic",
-        "alternateName": "Kumar Clinic, Hajipur",
-        "description": "Kumar Clinic led by Dr. Vijay Kumar (Certified by Royal College of Physicians, UK) provides specialist consultation in Diabetes Management, Cardiac & Blood Pressure Care, Chest & Pulmonary Care, General Medical Checkups, ECG, and Thyroid & Lifestyle Disorders in Hajipur, Bihar.",
-        "telephone": "+919135534991",
-        "image": "assets/images/dr-vijay-kumar-portrait.jpg",
-        "logo": "assets/images/logo.png",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "SDO Road, Opposite Veterinary Hospital",
-          "addressLocality": "Hajipur",
-          "addressRegion": "Bihar",
-          "postalCode": "844101",
-          "addressCountry": "IN"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drvijaykumar.vercel.app/#clinic",
+      "name": "Dr Vijay Kumar (Kumar Clinic)",
+      "alternateName": "Kumar Clinic, Hajipur",
+      "url": "https://drvijaykumar.vercel.app/",
+      "description": "Dr. Vijay Kumar is a diabetologist, cardiologist, and general physician certified by the Royal College of Physicians, UK, located at SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar. Offering Diabetes Management, Cardiac & BP Care, Chest & Pulmonary Care, Thyroid & Lifestyle Disorder Care, ECG testing, General Medical Checkups, Diet Counselling, and periodic free health camps. Open Mon-Sat, 10:00 AM - 6:00 PM (Sun Closed).",
+      "telephone": "+91-91355-34991",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SDO Road, Opposite Veterinary Hospital",
+        "addressLocality": "Hajipur",
+        "addressRegion": "Bihar",
+        "postalCode": "844101",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.6900651,
+        "longitude": 85.2054043
+      },
+      "hasMap": "https://maps.google.com/maps?cid=12593865212473369516",
+      "sameAs": [
+        "https://maps.google.com/maps?cid=12593865212473369516",
+        "https://wa.me/919135534991"
+      ],
+      "openingHours": "Mo-Sa 10:00-18:00",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ],
+      "isAcceptingNewPatients": true,
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "Cash, UPI, Google Pay, Debit Card, Credit Card, NFC Mobile Payments",
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "On-site parking",
+          "value": true
         },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 25.6900651,
-          "longitude": 85.2054043
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wheelchair-accessible entrance",
+          "value": true
         },
-        "hasMap": "https://www.google.com/maps?q=25.6900651,85.2054043",
-        "openingHoursSpecification": [
-          {
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Patient restroom",
+          "value": true
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+91-91355-34991",
+          "contactType": "appointments",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "Hindi",
+            "English"
+          ],
+          "url": "https://wa.me/919135534991",
+          "hoursAvailable": {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
             "opens": "10:00",
             "closes": "18:00"
           }
-        ],
-        "medicalSpecialty": [
-          "Diabetology",
-          "Cardiology",
-          "Pulmonology",
-          "GeneralPractice",
-          "InternalMedicine"
-        ],
-        "availableService": [
-          {
-            "@type": "MedicalTherapy",
-            "name": "Diabetes Management"
-          },
-          {
-            "@type": "MedicalTherapy",
-            "name": "Cardiac & Blood Pressure Care"
-          },
-          {
-            "@type": "MedicalTherapy",
-            "name": "Chest & Pulmonary Care"
-          },
-          {
-            "@type": "MedicalProcedure",
-            "name": "General Medical Checkup"
-          },
-          {
-            "@type": "DiagnosticProcedure",
-            "name": "ECG"
-          },
-          {
-            "@type": "MedicalTherapy",
-            "name": "Thyroid & Lifestyle Disorder Care"
-          }
-        ],
-        "paymentAccepted": "Cash, UPI, Google Pay, Debit Card, Credit Card, NFC",
-        "amenityFeature": [
-          {
-            "@type": "LocationFeatureSpecification",
-            "name": "On-site Parking",
-            "value": true
-          },
-          {
-            "@type": "LocationFeatureSpecification",
-            "name": "Wheelchair-Accessible Entrance",
-            "value": true
-          },
-          {
-            "@type": "LocationFeatureSpecification",
-            "name": "Patient Restroom",
-            "value": true
-          }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.4",
-          "reviewCount": "40",
-          "bestRating": "5",
-          "worstRating": "1"
+        }
+      ],
+      "medicalSpecialty": [
+        "https://schema.org/PrimaryCare",
+        "https://schema.org/Cardiovascular",
+        "https://schema.org/Endocrine",
+        "https://schema.org/Pulmonary"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalTherapy",
+          "name": "Diabetes Management",
+          "description": "Comprehensive diagnosis, blood sugar monitoring, HbA1c testing, insulin management, and personalized treatment plans for Type 1, Type 2, and gestational diabetes."
         },
-        "sameAs": [
-          "https://wa.me/919135534991"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "#faq-schema",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Dr. Vijay Kumar kaun hain aur unki specialization kya hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Dr. Vijay Kumar, Kumar Clinic, Hajipur ke diabetologist, cardiologist aur general physician hain. Ve Royal College of Physicians, UK se diabetologist aur cardiologist ke roop mein certified hain. Clinic mein diabetes (sugar), heart aur BP, chest/saans ki bimari, thyroid aur aam sehat sambandhi samasyaon ka ilaaj aur salah di jaati hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Kumar Clinic kahan sthit hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic ka pata hai: SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Veterinary Hospital ke saamne hone ki wajah se clinic aasaani se mil jaata hai. Clinic mein on-site parking, wheelchair-accessible entrance aur patient restroom ki suvidha uplabdh hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Clinic ka timing kya hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic Monday se Saturday, subah 10:00 baje se shaam 6:00 baje tak khula rehta hai. Sunday ko clinic band rehta hai. Aane se pehle call karke appointment confirm kar lena behtar rahega, taaki aapko zyada intezaar na karna pade."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Appointment kaise book karein?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Appointment ke liye clinic hours (Mon–Sat, 10 AM–6 PM) mein 91355 34991 par call karein, ya isi number par WhatsApp message bhejein. Website par koi form nahi hai — appointment sirf call/WhatsApp se hi book hota hai. Call par apna naam, umar aur bimari/samasya bata dein, aapko sahi samay de diya jayega."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Kya bina appointment ke seedha clinic aa sakte hain?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic mein appointment required hai, isliye bina appointment aane par aapko intezaar karna pad sakta hai ya us din number milna mushkil ho sakta hai. Behtar hai ki aane se pehle 91355 34991 par call/WhatsApp karke apna samay confirm kar lein."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Diabetes (sugar) ke ilaaj mein kya-kya suvidha hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic mein Type 1, Type 2 aur gestational (garbhavastha ke dauran hone wali) diabetes ka ilaaj hota hai. Isme blood sugar monitoring, HbA1c ke dwara sugar control ki jaanch, insulin management aur har patient ke liye personalized treatment plan shamil hai. Diet aur lifestyle par bhi salah di jaati hai, kyunki sugar control mein khaan-paan ki badi bhoomika hoti hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "BP aur heart ki samasya ke liye kya ilaaj milta hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic mein high BP (hypertension), cholesterol control, heart health monitoring aur preventive cardiac consultation ki suvidha hai. Agar aapko BP ki dawa chal rahi hai, chest mein bhaari-pan/dard, saans phoolna ya dil ki dhadkan tez/ajeeb lagti hai, to doctor se jaanch aur salah zaroor lein. Zaroorat padne par ECG bhi kiya jaata hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Saans, khansi, asthma ya COPD ka ilaaj hota hai kya?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Haan, clinic mein chest aur pulmonary care ke antargat asthma, purani khansi, bronchitis, COPD, allergy aur chest infection ka diagnosis aur ilaaj hota hai. Samay-samay par free PFT (Pulmonary Function Test) camp bhi lagta hai, jisse phaphde (lungs) ki sthiti jaanchi ja sakti hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Thyroid aur lifestyle disorders ka ilaaj hota hai kya?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Haan, thyroid disorders, metabolic samasyaon aur chronic lifestyle health conditions ki screening aur long-term management clinic mein hota hai. Wazan ka achanak badhna/ghatna, zyada thakan, baal jhadna ya ghabrahat jaise lakshan hon to thyroid jaanch aur doctor ki salah leni chahiye."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "General checkup aur bukhaar/infection ka ilaaj hota hai kya?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Haan, general medical checkup ke antargat routine physical examination, preventive screening, bukhaar, infection aur seasonal bimariyon ka ilaaj hota hai. Agar aapko samajh nahi aa raha ki samasya kis type ki hai, to general consultation se shuruaat karna sabse sahi rehta hai — doctor jaanch karke sahi disha mein guide karenge."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ECG test clinic mein hota hai kya, aur ye kyun karaya jaata hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Haan, clinic mein ECG (Electrocardiogram) testing aur uski expert evaluation hoti hai. ECG se dil ki dhadkan (heart rhythm) aur cardiac irregularities ka pata chalta hai. Chest pain, saans phoolna, dhadkan tez hona ya BP/diabetes ke patients mein doctor ki salah par ECG karaya jaata hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Free health camps mein kya-kya hota hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Kumar Clinic par samay-samay par free frequent health camps lagte hain, jinme PFT, Thyroid test, Blood Sugar test, HbA1c test, Liver FibroScan aur trained counsellor ke saath Diet Counselling jaise camps shamil hain, inke alawa aur bhi camps lagte rehte hain. In camps ka maksad hai ki log samay par jaanch karakar bimari ko shuruaat mein hi pakad sakein."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Free camp ki agli date kaise pata chalegi?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Camp ki date fix roop se pehle se ghoshit nahi hoti, isliye agli camp ki date jaanne ke liye clinic hours mein 91355 34991 par call karein ya WhatsApp par message bhejein — jaise, “Mujhe Free HbA1c Camp ki agli date jaanni hai.” Aapko date aur aane ka sahi samay bata diya jayega."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Diet counselling kis ke liye faydemand hai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Trained counsellor ke saath diet counselling khaas taur par diabetes, BP, thyroid, cholesterol aur wazan ki samasya wale patients ke liye faydemand hai. Isme aapki bimari, reports aur roz ke khaan-paan ko dekhkar practical diet plan aur lifestyle salah di jaati hai, jo dawa ke saath milkar ilaaj ko behtar banati hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Clinic mein payment kaise kar sakte hain?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Clinic mein Cash, UPI/Google Pay, Debit Card aur Credit Card se payment kar sakte hain. Contactless/NFC mobile payment ki suvidha bhi uplabdh hai, isliye sirf cash le jaana zaroori nahi hai."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Clinic band hone par ya Sunday ko urgent samasya ho to kya karein?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Phone calls clinic hours (Mon–Sat, 10 AM–6 PM) mein hi answer ki jaati hain, aur Sunday clinic band rehta hai. Kripya anaavashyak ya baar-baar call na karein; sirf sach mein urgent sthiti mein hi baar-baar call karein taaki sahi guidance samay par mil sake. Agar sthiti emergency wali hai — jaise tez chest pain, saans lene mein bahut takleef ya behoshi — to intezaar na karein aur turant najdeeki hospital ke emergency mein jayein."
-            }
-          }
-        ]
+        {
+          "@type": "MedicalTherapy",
+          "name": "Cardiac & Blood Pressure Care",
+          "description": "Evaluation and ongoing management of hypertension (high BP), cholesterol control, heart health monitoring, and preventive cardiac consultations."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Chest & Pulmonary Care",
+          "description": "Diagnosis and treatment for respiratory conditions including asthma, chronic cough, bronchitis, COPD, allergies, and chest infections."
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "General Medical Checkup",
+          "description": "Primary health consultations, routine physical examinations, preventive screenings, and treatment for fever, infections, and seasonal illnesses."
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "ECG (Electrocardiogram)",
+          "description": "Accurate ECG testing and expert evaluation to monitor heart rhythm and detect cardiac irregularities."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Thyroid & Lifestyle Disorder Care",
+          "description": "Screening and long-term medical management for thyroid disorders, metabolic issues, and chronic lifestyle health conditions."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Diet Counselling",
+          "description": "Practical diet planning and lifestyle guidance with a trained counsellor for diabetes, BP, thyroid, cholesterol, and weight management."
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "Free Health Camp Screenings",
+          "description": "Periodic free health camps including PFT (Pulmonary Function Test), Thyroid test, Blood Sugar test, HbA1c test, and Liver FibroScan."
+        }
+      ],
+      "employee": {
+        "@id": "https://drvijaykumar.vercel.app/#dr-vijay-kumar"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://drvijaykumar.vercel.app/#dr-vijay-kumar",
+      "name": "Dr. Vijay Kumar",
+      "url": "https://drvijaykumar.vercel.app/",
+      "telephone": "+91-91355-34991",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SDO Road, Opposite Veterinary Hospital",
+        "addressLocality": "Hajipur",
+        "addressRegion": "Bihar",
+        "postalCode": "844101",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.6900651,
+        "longitude": 85.2054043
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ],
+      "medicalSpecialty": [
+        "https://schema.org/PrimaryCare",
+        "https://schema.org/Cardiovascular",
+        "https://schema.org/Endocrine",
+        "https://schema.org/Pulmonary"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Certified Diabetologist and Cardiologist",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Royal College of Physicians, UK"
+        }
+      },
+      "worksFor": {
+        "@id": "https://drvijaykumar.vercel.app/#clinic"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://drvijaykumar.vercel.app/#website",
+      "url": "https://drvijaykumar.vercel.app/",
+      "name": "Dr Vijay Kumar (Kumar Clinic)",
+      "inLanguage": [
+        "en-IN",
+        "hi-IN"
+      ],
+      "publisher": {
+        "@id": "https://drvijaykumar.vercel.app/#clinic"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drvijaykumar.vercel.app/#webpage",
+      "url": "https://drvijaykumar.vercel.app/",
+      "name": "Dr. Vijay Kumar (Kumar Clinic), Hajipur — Diabetologist, Cardiologist & General Physician",
+      "inLanguage": [
+        "en-IN",
+        "hi-IN"
+      ],
+      "isPartOf": {
+        "@id": "https://drvijaykumar.vercel.app/#website"
+      },
+      "about": [
+        {
+          "@id": "https://drvijaykumar.vercel.app/#clinic"
+        },
+        {
+          "@id": "https://drvijaykumar.vercel.app/#dr-vijay-kumar"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drvijaykumar.vercel.app/#clinic"
+      },
+      "breadcrumb": {
+        "@id": "https://drvijaykumar.vercel.app/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drvijaykumar.vercel.app/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drvijaykumar.vercel.app/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drvijaykumar.vercel.app/#faq",
+      "inLanguage": "hi-Latn",
+      "isPartOf": {
+        "@id": "https://drvijaykumar.vercel.app/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Dr. Vijay Kumar kaun hain aur unki specialization kya hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dr. Vijay Kumar, Kumar Clinic, Hajipur ke diabetologist, cardiologist aur general physician hain. Ve Royal College of Physicians, UK se diabetologist aur cardiologist ke roop mein certified hain. Clinic mein diabetes (sugar), heart aur BP, chest/saans ki bimari, thyroid aur aam sehat sambandhi samasyaon ka ilaaj aur salah di jaati hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kumar Clinic kahan sthit hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic ka pata hai: SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Veterinary Hospital ke saamne hone ki wajah se clinic aasaani se mil jaata hai. Clinic mein on-site parking, wheelchair-accessible entrance aur patient restroom ki suvidha uplabdh hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Clinic ka timing kya hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic Monday se Saturday, subah 10:00 baje se shaam 6:00 baje tak khula rehta hai. Sunday ko clinic band rehta hai. Aane se pehle call karke appointment confirm kar lena behtar rahega, taaki aapko zyada intezaar na karna pade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Appointment kaise book karein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Appointment ke liye clinic hours (Mon–Sat, 10 AM–6 PM) mein 91355 34991 par call karein, ya isi number par WhatsApp message bhejein. Website par koi form nahi hai — appointment sirf call/WhatsApp se hi book hota hai. Call par apna naam, umar aur bimari/samasya bata dein, aapko sahi samay de diya jayega."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kya bina appointment ke seedha clinic aa sakte hain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic mein appointment required hai, isliye bina appointment aane par aapko intezaar karna pad sakta hai ya us din number milna mushkil ho sakta hai. Behtar hai ki aane se pehle 91355 34991 par call/WhatsApp karke apna samay confirm kar lein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Diabetes (sugar) ke ilaaj mein kya-kya suvidha hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic mein Type 1, Type 2 aur gestational (garbhavastha ke dauran hone wali) diabetes ka ilaaj hota hai. Isme blood sugar monitoring, HbA1c ke dwara sugar control ki jaanch, insulin management aur har patient ke liye personalized treatment plan shamil hai. Diet aur lifestyle par bhi salah di jaati hai, kyunki sugar control mein khaan-paan ki badi bhoomika hoti hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "BP aur heart ki samasya ke liye kya ilaaj milta hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic mein high BP (hypertension), cholesterol control, heart health monitoring aur preventive cardiac consultation ki suvidha hai. Agar aapko BP ki dawa chal rahi hai, chest mein bhaari-pan/dard, saans phoolna ya dil ki dhadkan tez/ajeeb lagti hai, to doctor se jaanch aur salah zaroor lein. Zaroorat padne par ECG bhi kiya jaata hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Saans, khansi, asthma ya COPD ka ilaaj hota hai kya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan, clinic mein chest aur pulmonary care ke antargat asthma, purani khansi, bronchitis, COPD, allergy aur chest infection ka diagnosis aur ilaaj hota hai. Samay-samay par free PFT (Pulmonary Function Test) camp bhi lagta hai, jisse phaphde (lungs) ki sthiti jaanchi ja sakti hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Thyroid aur lifestyle disorders ka ilaaj hota hai kya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan, thyroid disorders, metabolic samasyaon aur chronic lifestyle health conditions ki screening aur long-term management clinic mein hota hai. Wazan ka achanak badhna/ghatna, zyada thakan, baal jhadna ya ghabrahat jaise lakshan hon to thyroid jaanch aur doctor ki salah leni chahiye."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "General checkup aur bukhaar/infection ka ilaaj hota hai kya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan, general medical checkup ke antargat routine physical examination, preventive screening, bukhaar, infection aur seasonal bimariyon ka ilaaj hota hai. Agar aapko samajh nahi aa raha ki samasya kis type ki hai, to general consultation se shuruaat karna sabse sahi rehta hai — doctor jaanch karke sahi disha mein guide karenge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ECG test clinic mein hota hai kya, aur ye kyun karaya jaata hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan, clinic mein ECG (Electrocardiogram) testing aur uski expert evaluation hoti hai. ECG se dil ki dhadkan (heart rhythm) aur cardiac irregularities ka pata chalta hai. Chest pain, saans phoolna, dhadkan tez hona ya BP/diabetes ke patients mein doctor ki salah par ECG karaya jaata hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Free health camps mein kya-kya hota hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kumar Clinic par samay-samay par free frequent health camps lagte hain, jinme PFT, Thyroid test, Blood Sugar test, HbA1c test, Liver FibroScan aur trained counsellor ke saath Diet Counselling jaise camps shamil hain, inke alawa aur bhi camps lagte rehte hain. In camps ka maksad hai ki log samay par jaanch karakar bimari ko shuruaat mein hi pakad sakein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Free camp ki agli date kaise pata chalegi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Camp ki date fix roop se pehle se ghoshit nahi hoti, isliye agli camp ki date jaanne ke liye clinic hours mein 91355 34991 par call karein ya WhatsApp par message bhejein — jaise, \"Mujhe Free HbA1c Camp ki agli date jaanni hai.\" Aapko date aur aane ka sahi samay bata diya jayega."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Diet counselling kis ke liye faydemand hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trained counsellor ke saath diet counselling khaas taur par diabetes, BP, thyroid, cholesterol aur wazan ki samasya wale patients ke liye faydemand hai. Isme aapki bimari, reports aur roz ke khaan-paan ko dekhkar practical diet plan aur lifestyle salah di jaati hai, jo dawa ke saath milkar ilaaj ko behtar banati hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Clinic mein payment kaise kar sakte hain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinic mein Cash, UPI/Google Pay, Debit Card aur Credit Card se payment kar sakte hain. Contactless/NFC mobile payment ki suvidha bhi uplabdh hai, isliye sirf cash le jaana zaroori nahi hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Clinic band hone par ya Sunday ko urgent samasya ho to kya karein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phone calls clinic hours (Mon–Sat, 10 AM–6 PM) mein hi answer ki jaati hain, aur Sunday clinic band rehta hai. Kripya anaavashyak ya baar-baar call na karein; sirf sach mein urgent sthiti mein hi baar-baar call karein taaki sahi guidance samay par mil sake. Agar sthiti emergency wali hai — jaise tez chest pain, saans lene mein bahut takleef ya behoshi — to intezaar na karein aur turant najdeeki hospital ke emergency mein jayein."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -423,7 +581,7 @@
 
         <div class="hero__visual" data-reveal data-delay="120">
           <div class="hero__portrait-frame">
-            <img src="assets/images/dr-vijay-kumar-portrait.jpg" alt="Dr. Vijay Kumar at Kumar Clinic, Hajipur" class="hero__portrait-img" loading="eager" fetchpriority="high" decoding="async" />
+            <img src="assets/images/dr-vijay-kumar-portrait.jpg" alt="Dr. Vijay Kumar at Kumar Clinic, Hajipur" class="hero__portrait-img" width="675" height="900" loading="eager" fetchpriority="high" decoding="async" />
             <div class="hero__glass-card">
               <div class="status-pill" id="liveStatusHero">
                 <span class="status-dot"></span>
@@ -517,16 +675,16 @@
 
           <div class="about__gallery" data-reveal data-delay="120">
             <div class="gallery-main">
-              <img src="assets/images/clinic-consultation.jpg" alt="Dr. Vijay Kumar consulting with a patient at Kumar Clinic" loading="lazy" />
+              <img src="assets/images/clinic-consultation.jpg" alt="Dr. Vijay Kumar consulting with a patient at Kumar Clinic" width="900" height="405" loading="lazy" decoding="async" />
               <div class="gallery-caption">Patient Consultation &amp; Clinical Examination</div>
             </div>
             <div class="gallery-sub">
               <div class="gallery-card">
-                <img src="assets/images/clinic-bp-check.jpg" alt="Blood pressure evaluation at Kumar Clinic Hajipur" loading="lazy" />
+                <img src="assets/images/clinic-bp-check.jpg" alt="Blood pressure evaluation at Kumar Clinic Hajipur" width="449" height="800" loading="lazy" decoding="async" />
                 <div class="gallery-caption">Blood Pressure &amp; Cardiac Check</div>
               </div>
               <div class="gallery-card">
-                <img src="assets/images/clinic-waiting-area.jpg" alt="Spacious patient waiting hall at Kumar Clinic" loading="lazy" />
+                <img src="assets/images/clinic-waiting-area.jpg" alt="Spacious patient waiting hall at Kumar Clinic" width="800" height="449" loading="lazy" decoding="async" />
                 <div class="gallery-caption">Spacious Waiting Area</div>
               </div>
             </div>
@@ -1330,7 +1488,7 @@
             </div>
 
             <div class="location-photo">
-              <img src="assets/images/clinic-exterior.jpg" alt="Kumar Clinic exterior building on SDO Road, Hajipur" loading="lazy" />
+              <img src="assets/images/clinic-exterior.jpg" alt="Kumar Clinic exterior building on SDO Road, Hajipur" width="506" height="900" loading="lazy" decoding="async" />
               <div class="gallery-caption">Clinic Entrance &amp; On-Site Parking — SDO Road, Hajipur</div>
             </div>
 
@@ -1364,9 +1522,10 @@
     </section>
 
     <!-- =========================================================
-         SECTION 10: FINAL CTA BAND
+         SECTION 10: FINAL CTA BAND (BOOKING / CONTACT ANCHOR)
     ========================================================= -->
-    <section class="cta-band">
+    <section class="cta-band" id="contact">
+      <span id="book" aria-hidden="true"></span>
       <div class="container cta-band__inner" data-reveal>
         <div class="cta-band__text">
           <span class="eyebrow eyebrow--light">Book Your Consultation</span>
@@ -1473,6 +1632,6 @@
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="script.js?v=3" defer></script>
+  <script src="script.js?v=4" defer></script>
 </body>
 </html>

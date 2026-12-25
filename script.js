@@ -147,3 +147,13 @@
       loadMap();
     }
   }
+
+  /* 7. Ensure deep-link hashes (#contact, #book, #free-camps, #faq) land accurately */
+  if (window.location.hash) {
+    window.addEventListener('load', () => {
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target) {
+        requestAnimationFrame(() => target.scrollIntoView({ behavior: 'auto', block: 'start' }));
+      }
+    });
+  }
