@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hajipur me sugar ke doctor ki fees?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: consultation fees]"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya insulin bhi shuru karte hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zaroorat padne par doctor insulin ki salah aur sahi tareeka samjhate hain. Insulin ka matlab haar nahi hai, ye sugar control ka ek surakshit sadhan hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Follow-up kitne din me karana hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aam taur par 1–3 mahine me HbA1c ke saath, lekin ye aapki report par nirbhar hai."
+      }
+    }
+  ]
+}

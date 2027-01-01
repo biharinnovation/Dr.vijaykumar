@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Diabetes Doctor in Hajipur | Sugar Specialist, Kumar Clinic",
+  "description": "Hajipur me diabetes (sugar) ka ilaaj aur HbA1c management — Dr. Vijay Kumar, Kumar Clinic, SDO Road. Appointment: +91 91355 34991, Mon–Sat 10 AM–6 PM.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/diabetes-doctor-hajipur",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "best diabetologist in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

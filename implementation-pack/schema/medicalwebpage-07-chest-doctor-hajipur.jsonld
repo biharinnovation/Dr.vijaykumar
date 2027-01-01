@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Chest Doctor in Hajipur | Asthma, COPD, Khansi — Kumar Clinic",
+  "description": "Hajipur me asthma, COPD, purani khansi aur saans ki bimari ke liye consultation — Dr. Vijay Kumar, Kumar Clinic, SDO Road. Appointment: +91 91355 34991.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/chest-doctor-hajipur",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "chest doctor in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

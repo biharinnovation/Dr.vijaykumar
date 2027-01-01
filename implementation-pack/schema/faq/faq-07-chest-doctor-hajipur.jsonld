@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Khansi kitne din se zyada ho to doctor ko dikhayein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3 hafte se zyada khansi ho, ya khoon/wazan ghatna/saans phoolna saath ho, to turant dikhayein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya inhaler ki aadat pad jati hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi. Inhaler bimari ko control karta hai, aadat nahi dalta. Bina salah band karne se attack aa sakta hai."
+      }
+    }
+  ]
+}

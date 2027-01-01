@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Physician in Hajipur | Dr. Vijay Kumar, Kumar Clinic, SDO Road",
+  "description": "Hajipur me physician consultation ke liye Dr. Vijay Kumar, Kumar Clinic, SDO Road. Diabetes, BP, chest, thyroid aur general checkup. Appointment: +91 91355 34991, Mon–Sat 10 AM–6 PM.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "physician in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

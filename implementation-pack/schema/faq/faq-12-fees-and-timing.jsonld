@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hajipur me physician ki fees kitni hoti hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Har clinic ki fees alag hoti hai. Kumar Clinic ki fees upar di hai; tulna karte samay doctor ki qualification aur samay bhi dekhein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Follow-up me dobara fees lagti hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: follow-up policy]"
+      }
+    }
+  ]
+}

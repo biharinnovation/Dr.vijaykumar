@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Doctor Fees & Clinic Timing in Hajipur | Kumar Clinic",
+  "description": "Kumar Clinic Hajipur ki consultation fees aur timing ki jaankari. Samay Mon–Sat 10 AM–6 PM. Appointment: +91 91355 34991.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/fees-and-timing",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "doctor fees in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

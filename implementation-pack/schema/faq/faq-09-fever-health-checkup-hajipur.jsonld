@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Bukhar me test kab karana chahiye?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aam taur par 2–3 din ke bukhar ke baad, ya lakshan dekhkar pehle bhi. Doctor tay karenge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Checkup ke liye khaali pet aana hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sugar/lipid ke liye 8–10 ghante khaali pet. Appointment par confirm kar lein."
+      }
+    }
+  ]
+}

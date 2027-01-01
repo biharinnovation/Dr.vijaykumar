@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "About Dr. Vijay Kumar | Physician, Kumar Clinic Hajipur",
+  "description": "Dr. Vijay Kumar, Kumar Clinic, SDO Road, Hajipur ke baare me jaankari — consultation, samay aur appointment. Call/WhatsApp: +91 91355 34991.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/about-dr-vijay-kumar",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "dr vijay kumar hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

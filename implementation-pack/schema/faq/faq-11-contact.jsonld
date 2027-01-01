@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Clinic ka phone number kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "+91 91355 34991"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sunday ko khula hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, Sunday band rehta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Parking hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: parking ki suvidha]"
+      }
+    }
+  ]
+}

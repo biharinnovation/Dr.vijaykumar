@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Chest pain ho to kya karein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Turant nazdeeki hospital emergency jayein ya 108/112 call karein. Clinic OPD samay me khulta hai, emergency seva nahi hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ECG ki fees kitni hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: ECG charges]"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "BP check karane kab aayein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subah ki dawa/chai se pehle ki reading sabse sahi hoti hai. Ghar ki readings diary me likhkar laayein."
+      }
+    }
+  ]
+}

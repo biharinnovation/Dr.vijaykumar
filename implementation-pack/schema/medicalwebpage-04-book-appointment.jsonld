@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Doctor Appointment in Hajipur | Kumar Clinic Booking, Fees, Timing",
+  "description": "Hajipur me doctor appointment book karein — Kumar Clinic, SDO Road. Call/WhatsApp +91 91355 34991. Samay Mon–Sat 10 AM–6 PM, Sunday band. Fees aur timing ki jaankari yahan.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/book-appointment",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "doctor appointment in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

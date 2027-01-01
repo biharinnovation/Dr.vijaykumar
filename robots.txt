@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /implementation-pack/
 
 Sitemap: https://drvijaykumar.vercel.app/sitemap.xml

@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hajipur me sabse achha physician kaun hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Iska koi ek jawab nahi hai. Qualification, anubhav, reviews, fees aur doctor ka samjhane ka tareeka dekhkar faisla karein. Kumar Clinic ki jaankari is page par di hai, tulna aap khud kar sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Physician aur general physician me kya antar hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "General physician aam aur purani bimariyon ka pehla doctor hota hai; physician (internal medicine) usi ka visheshagya roop hai jo diabetes, BP, thyroid jaisi lambe samay ki bimariyon ko gehrai se sambhalta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Appointment kaise lein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "+91 91355 34991 par call/WhatsApp karein, Mon–Sat 10 AM–6 PM."
+      }
+    }
+  ]
+}

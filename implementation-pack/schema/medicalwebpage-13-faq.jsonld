@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "FAQ — Kumar Clinic Hajipur | Appointment, Fees, Timing, Ilaaj",
+  "description": "Kumar Clinic Hajipur ke aam sawal-jawab: appointment, fees, timing, diabetes, BP, thyroid aur checkup. Call/WhatsApp +91 91355 34991.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/faq",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "doctor appointment in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

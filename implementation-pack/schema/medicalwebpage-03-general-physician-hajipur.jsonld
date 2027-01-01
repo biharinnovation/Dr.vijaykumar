@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Best General Physician in Hajipur | Dr. Vijay Kumar, Kumar Clinic",
+  "description": "Hajipur me general physician consultation — bukhar, kamzori, BP, sugar, thyroid aur general checkup. Kumar Clinic, SDO Road. Appointment: +91 91355 34991, Mon–Sat 10–6.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/general-physician-hajipur",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "best general physician in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

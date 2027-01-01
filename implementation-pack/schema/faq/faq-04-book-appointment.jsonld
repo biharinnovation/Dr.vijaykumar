@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Doctor appointment number kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "+91 91355 34991 — call aur WhatsApp dono isi number par hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aaj clinic khula hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mon–Sat 10 AM–6 PM khula rehta hai, Sunday band. Pakka karne ke liye call kar lein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Appointment cancel/reschedule kaise karein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usi number par call/WhatsApp karke bata dein, taaki wo samay kisi aur mareez ko mil sake."
+      }
+    }
+  ]
+}

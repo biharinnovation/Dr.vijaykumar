@@ -1,0 +1,123 @@
+DR. VIJAY KUMAR, HAJIPUR — WEBSITE SEO IMPLEMENTATION PROMPT
+Date: 1 January 2027
+Ye prompt developer ya AI coding tool ko jaisa hai waisa de dein, saath me poora pack (pages/, metadata/, schema/, gmb/) dein.
+
+====================================================================
+KAAM KYA HAI
+====================================================================
+Dr. Vijay Kumar (Kumar Clinic), SDO Road, Opposite Veterinary Hospital,
+Hajipur, Bihar 844101 ki website ko 1 page se 13 page ki SEO-ready site
+banana hai. Saara content pack ke pages/ folder me taiyaar hai — content
+dobara mat likho, wahi lagao. Metadata metadata/metadata-all-pages.csv se
+lo, schema schema/ folder ki JSON-LD files se lagao.
+
+Pakki jaankari (badalni nahi hai):
+- Naam: Dr Vijay Kumar (Kumar Clinic)
+- Pata: SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101
+- Primary phone/WhatsApp: +91 91355 34991 (har jagah ek jaisa — NAP consistency)
+- Samay: Mon–Sat 10 AM–6 PM, Sunday band
+- Google rating: 4.4 star, 40 reviews (1 Jan 2027)
+
+Jahan [CONFIRM: ...] likha hai, wahan ruk jao aur owner se poochho.
+Fees, degree, registration, experience — kuch bhi invent mat karo.
+
+====================================================================
+ORDER (isi kram me karo)
+====================================================================
+1. CUSTOM DOMAIN PEHLE: Site vercel.app subdomain par hai. Pehle custom
+   domain lagao, phir pages banao. Pack me jahan [CONFIRM: custom domain]
+   hai wahan asal domain (https://www....) lagao — canonical, schema,
+   sitemap, OG tags sab me. Purane vercel URL se naye domain ke har page
+   par 301 redirect lagao. www aur non-www me se ek chunno, dusra usi par
+   301 karo. http se https 301.
+2. HOLD placeholders owner se confirm karke bharo (fees, degree,
+   registration, domain). Confirm hue bina wo page live mat karo.
+3. PAGES banao, is order me: homepage, general-physician-hajipur,
+   diabetes-doctor-hajipur, heart-bp-doctor-hajipur, book-appointment,
+   best-physician-in-hajipur, chest-doctor-hajipur,
+   thyroid-doctor-hajipur, fever-health-checkup-hajipur,
+   about-dr-vijay-kumar, contact, fees-and-timing, faq.
+   URL slug bilkul wahi rakho jo page file me diya hai.
+4. SCHEMA lagao (neeche niyam dekho), phir Rich Results Test se validate.
+5. SITEMAP/ROBOTS, phir Search Console me sitemap submit.
+6. GMB checklist (gmb/ folder) owner ke saath poori karo.
+
+====================================================================
+SEO RULES — HAR PAGE PAR
+====================================================================
+- Ek page = ek H1. H1 page file me diya hai, waisa hi rakho.
+- Title tag aur meta description metadata CSV se exact lagao. Har page ka
+  title alag hai, duplicate mat karo.
+- Canonical har page par apna URL (metadata CSV me diya hai).
+- OG tags: og:title, og:description, og:type, og:url metadata se.
+  og:image clinic/doctor ki asal photo, kam se kam 1200x630.
+- Internal links: page file ke "Andar ke Links" section ke hisaab se body
+  ke andar lagao, sirf footer me nahi. Anchor text wahi rakho.
+- CTA: har page par upar aur neeche Call (+91 91355 34991, tel:+919135534991)
+  aur WhatsApp (https://wa.me/919135534991) button. Mobile par neeche
+  sticky Call/WhatsApp bar.
+- NAP (naam, pata, phone) header/footer/contact/schema/GMB — har jagah
+  ek jaisa: Dr Vijay Kumar (Kumar Clinic), SDO Road, Opposite Veterinary
+  Hospital, Hajipur, Bihar 844101, +91 91355 34991.
+- Tasveerein: asal clinic/doctor photo, WebP format, har photo ka
+  arth-poorn alt text (jaise "Kumar Clinic, SDO Road, Hajipur").
+  Stock photo par doctor ka naam mat lagao.
+- Keyword stuffing bilkul nahi. Content taiyaar hai, usme keyword
+  zabardasti mat ghusao.
+- Medical daave: ilaaj ki guarantee, "best" ka pakka daava, 24x7 emergency
+  ka daava — bilkul nahi. Emergency copy jaisi hai waisi rakho.
+- FAQ section page par dikhna chahiye aur FAQ schema se word-to-word
+  match karna chahiye.
+- Breadcrumb har page par dikhao (Home > Page) aur BreadcrumbList schema lagao.
+- Page speed: hero image compress + preload, font display swap, faltu
+  script nahi. Mobile 390px par layout test karo, text kata/chhupa na ho.
+- Accessibility: button par saaf label, rang ka contrast sahi, font
+  kam se kam 16px body text.
+
+====================================================================
+SCHEMA RULES
+====================================================================
+- Homepage: schema/medicalclinic-physician.jsonld + schema/website.jsonld
+- Har page: schema/faq/faq-<page>.jsonld + schema/breadcrumb-<page>.jsonld
+  + schema/medicalwebpage-<page>.jsonld
+- Domain confirm hote hi schema ke url/@id me asal domain lagao.
+- aggregateRating 4.4/40 asal GBP rating hai (1 Jan 2027). Rating badle
+  to update karo, warna hata do. Fake review schema kabhi nahi.
+- Geo coordinates abhi nahi dale hain. GMB pin se confirm karke
+  MedicalClinic schema me "geo" jodo, andaze se mat dalo.
+- Price/fees schema me tabhi dalo jab fees confirm ho jaye.
+- Lagane ke baad har page Google Rich Results Test
+  (search.google.com/test/rich-results) se validate karo, screenshot rakho.
+- Dhyaan do: schema lagane se GMB khud nahi badalta. GMB owner ko apne
+  Google account se update karna hoga (gmb checklist dekho).
+
+====================================================================
+SITEMAP / ROBOTS / TECHNICAL
+====================================================================
+- sitemap.xml me saare 13 URL, lastmod sirf tab badlo jab content badle.
+- robots.txt: sab allow, sitemap ka URL do. Admin/test page block karo.
+- 404 page banao: "Page nahi mila" + homepage aur appointment ke link.
+- Purane vercel URL se naye domain par page-to-page 301 redirect.
+- Search Console me naya domain verify karke sitemap submit karo.
+- Google Analytics/Tag Manager owner ke account se lagao (ID owner dega).
+
+====================================================================
+VERIFICATION CHECKLIST (kaam ke baad ye sab dikhao)
+====================================================================
+[ ] 13 page live URL ki list, har page khul raha hai
+[ ] Har page ka title/H1 screenshot ya list, ek H1 har page par
+[ ] Metadata CSV se title/description match
+[ ] Canonical har page par sahi domain ke saath
+[ ] Internal links click karke check, koi toota link nahi
+[ ] Call aur WhatsApp button mobile par kaam kar rahe hain
+[ ] Schema Rich Results Test pass, har page type ka screenshot
+[ ] Sitemap me 13 URL, Search Console me submit
+[ ] Purana vercel URL naye domain par 301 ho raha hai
+[ ] Mobile 390px screenshot homepage + 2 money page ke
+[ ] PageSpeed report (mobile) date ke saath
+[ ] [CONFIRM] placeholders ek bhi bacha nahi, ya bache hain to list
+[ ] NAP har jagah ek jaisa: naam, pata, +91 91355 34991, Mon–Sat 10–6
+
+Ranking position ya date ki guarantee is kaam me nahi hai. Kaam ka matlab
+hai har keyword cluster sahi page par, saaf signal ke saath. Asar aane me
+hafte lagte hain, har hafte Search Console se disha dekho.

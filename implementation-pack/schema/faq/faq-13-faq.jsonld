@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Appointment kaise lein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "+91 91355 34991 par call ya WhatsApp karein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Clinic kahan hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sunday khula hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, Sunday band hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fees kitni hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: consultation fees]"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Purani report laani hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, purani reports aur dawa ki strip laane se ilaaj sahi hota hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Emergency me kya karein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nazdeeki hospital emergency jayein ya 108/112 call karein."
+      }
+    }
+  ]
+}

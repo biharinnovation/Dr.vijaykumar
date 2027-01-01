@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Doctor ki degree kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: degree] — confirm hote hi yahan likhi jayegi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya doctor ghar par aate hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: home visit hota hai ya nahi]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Dr. Vijay Kumar — Kumar Clinic, Hajipur",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Dr Vijay Kumar (Kumar Clinic)",
+    "telephone": "+919135534991"
+  }
+}

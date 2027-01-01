@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Heart & BP Doctor in Hajipur | ECG, Hypertension, Kumar Clinic",
+  "description": "Hajipur me BP (hypertension), heart risk jaanch aur ECG ke liye Dr. Vijay Kumar, Kumar Clinic, SDO Road. Appointment: +91 91355 34991, Mon–Sat 10 AM–6 PM.",
+  "url": "[CONFIRM: custom domain, jaise https://www.drvijaykumarhajipur.in]/heart-bp-doctor-hajipur",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "heart doctor in hajipur"
+  },
+  "lastReviewed": "2027-01-01",
+  "reviewedBy": {
+    "@type": "Physician",
+    "name": "Dr. Vijay Kumar"
+  }
+}

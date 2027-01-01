@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hajipur me physician ki appointment kaise milegi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "+91 91355 34991 par call ya WhatsApp karke samay lein. Clinic Mon–Sat 10 AM–6 PM khulta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya bina appointment dikha sakte hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appointment lene se intezaar kam hota hai. Bina appointment aane par us din ke mareezon ke hisaab se samay mil sakta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Consultation fees kitni hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[CONFIRM: consultation fees] — fees confirm hote hi yahan aur fees page par ek jaisi likhi jayegi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sunday ko clinic khulta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, Ravivaar ko clinic band rehta hai."
+      }
+    }
+  ]
+}

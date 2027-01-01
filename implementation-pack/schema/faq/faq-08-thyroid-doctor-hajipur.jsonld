@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Thyroid ki dawa jeevan bhar chalegi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kuch mareezon me lambe samay tak chalti hai. Samay-samay par TSH karke dose sahi rakhi jati hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wazan kam karne ki dawa milti hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pehle khaan-paan aur activity ka plan banta hai. Dawa ki zaroorat ho to doctor jaanch ke baad hi salah denge, koi shortcut guarantee nahi di jati."
+      }
+    }
+  ]
+}

@@ -1988,3 +1988,218 @@ a {
     padding: 0 18px 18px 18px;
   }
 }
+
+/* ==========================================================================
+   SUBPAGE & INTERNAL GUIDES STYLES (13-PAGE ARCHITECTURE)
+   ========================================================================== */
+.page-hero {
+  padding: 44px 0 48px;
+  background: linear-gradient(145deg, var(--navy-950) 0%, var(--navy-900) 60%, #0B3A3D 100%);
+  color: var(--white);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 18px;
+}
+
+.breadcrumb a {
+  color: var(--teal-100);
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.page-hero__desc {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 740px;
+  margin-bottom: 24px;
+}
+
+.article-shell {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.article-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 34px 32px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.article-card h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  color: var(--navy-900);
+  margin-bottom: 12px;
+}
+
+.article-card p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.72;
+  margin-bottom: 12px;
+}
+
+.article-card p:last-child {
+  margin-bottom: 0;
+}
+
+.article-card ul {
+  margin: 12px 0 0 20px;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.article-card--highlight {
+  background: linear-gradient(135deg, var(--teal-50), #F8FAFC);
+  border-color: rgba(13, 148, 136, 0.25);
+}
+
+.article-disclaimer {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  margin-top: 24px;
+}
+
+.internal-links-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-top: 28px;
+}
+
+.internal-links-box h2 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--navy-900);
+  margin-bottom: 14px;
+}
+
+.internal-links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.internal-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  border: 1px solid var(--border-strong);
+  color: var(--navy-900);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all var(--transition);
+}
+
+.internal-link-pill:hover {
+  background: var(--navy-900);
+  color: var(--white);
+  border-color: var(--navy-900);
+  transform: translateY(-2px);
+}
+
+.guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.guide-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--teal-600);
+}
+
+.guide-card__title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--navy-900);
+}
+
+.guide-card__arrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--teal-700);
+}
+
+.fee-highlight-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(20, 184, 166, 0.16);
+  border: 1px solid rgba(20, 184, 166, 0.35);
+  color: var(--teal-100);
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.not-found {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 64px 20px;
+}
+
+@media (max-width: 900px) {
+  .guides-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .article-card {
+    padding: 24px 20px;
+  }
+
+  .guides-grid {
+    grid-template-columns: 1fr;
+  }
+}
