@@ -157,3 +157,14 @@
       }
     });
   }
+
+  /* 8. Services Dropdown Toggle for Mobile / Click */
+  document.querySelectorAll('.nav-dropdown__trigger').forEach((trigger) => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const parent = trigger.closest('.nav-dropdown');
+      if (!parent) return;
+      const isOpen = parent.classList.toggle('is-open');
+      trigger.setAttribute('aria-expanded', String(isOpen));
+    });
+  });

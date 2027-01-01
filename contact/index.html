@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 
   <script type="application/ld+json">
 {
@@ -94,6 +94,30 @@
         "@type": "Answer",
         "text": "Haan, clinic par on-site parking aur wheelchair-accessible entrance uplabdh hai."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Clinic par parking aur wheelchair ki suvidha hai kya?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, clinic par on-site parking, wheelchair-accessible entrance aur patient restroom uplabdh hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Clinic mein payment ke kaun-se options chalte hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cash, UPI / Google Pay, Debit Card, Credit Card aur NFC (Tap & Pay) sabhi uplabdh hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya clinic dopahar mein lunch ke liye band hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, koi fixed lunch break nahi hai. Clinic Mon–Sat 10 AM–6 PM lagatar khula rehta hai."
+      }
     }
   ]
 }
@@ -132,12 +156,29 @@
       </a>
 
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
-        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
-        <a href="/#services" class="navbar__link">Services</a>
-        <a href="/#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
+        <a href="/" class="navbar__link">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Services</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="/best-physician-in-hajipur" class="nav-dropdown__item" role="menuitem">Best Physician in Hajipur</a>
+            <a href="/general-physician-hajipur" class="nav-dropdown__item" role="menuitem">General Physician</a>
+            <a href="/diabetes-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Diabetes Doctor</a>
+            <a href="/heart-bp-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Heart &amp; BP Doctor</a>
+            <a href="/chest-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Chest Doctor</a>
+            <a href="/thyroid-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Thyroid Doctor</a>
+            <a href="/fever-health-checkup-hajipur" class="nav-dropdown__item" role="menuitem">Fever &amp; Health Checkup</a>
+          </div>
+        </div>
         <a href="/fees-and-timing" class="navbar__link">Fees &amp; Timing</a>
+        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
         <a href="/faq" class="navbar__link">FAQ</a>
         <a href="/contact" class="navbar__link">Contact</a>
+        <a href="/book-appointment" class="navbar__book-btn">Book Appointment</a>
       </nav>
 
       <div class="navbar__actions">
@@ -152,12 +193,12 @@
   </header>
 
   <main>
-    <!-- Page Hero + Breadcrumb + Top CTA -->
+    <!-- Page Hero + Visible Breadcrumb + Top CTA -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
+          <span aria-hidden="true">&gt;</span>
           <span>Contact — Kumar Clinic, Hajipur</span>
         </nav>
 
@@ -196,6 +237,30 @@
             <h2>Appointment Lein</h2>
             <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Samay: Mon–Sat 10 AM–6 PM, Sunday band. Call/WhatsApp: <strong>+91 91355 34991</strong>.</p>
           </article>
+          <article class="article-card" data-reveal>
+            <h2>Clinic Tak Kaise Pahunchein (SDO Road, Hajipur)</h2>
+            <p>Kumar Clinic, SDO Road par Veterinary Hospital ke bilkul saamne (Opposite Veterinary Hospital), Hajipur, Bihar 844101 mein sthit hai. Hajipur railway station, Sadar Hospital aur mukhya bazar se yahan aana aasan hai. Clinic par on-site parking aur wheelchair-accessible entrance ki suvidha hai, jisse buzurgon aur wheel-chair wale mareezon ko suvidha hoti hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Call aur WhatsApp Par Sampark Karne Ka Sahi Samay</h2>
+            <p>Appointment book karne ya kisi jaankari ke liye +91 91355 34991 par call karein ya isi number par WhatsApp message bhejein. Phone calls sirf clinic hours (Monday–Saturday, 10:00 AM – 6:00 PM) mein hi answer ki jaati hain; Sunday clinic band rehta hai. Kripya anaavashyak ya baar-baar call karne se bachein, sirf sach mein urgent sthiti mein hi call karein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Fees, Payment aur Emergency Nirdesh</h2>
+            <p>Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Clinic par Cash, UPI / Google Pay, Debit Card, Credit Card aur NFC contactless payment sabhi swikar kiye jaate hain. Agar mareez ko tez seene ka dard, saans lene mein gambhir takleef ya behoshi ho, to call/appointment ka intezaar na karein aur turant najdeeki hospital ke emergency mein jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Appointment Ke Liye Zaroori Jaankari aur Clinic Guidelines</h2>
+            <p>Call ya WhatsApp karte samay kripya mareez ka naam, umar aur mukhya shikayat (jaise diabetes, BP, chest/saans, thyroid, bukhar ya general checkup) batayein. Clinic mein bacchon aur badon dono ka ilaaj hota hai. Abhi home visit aur online video consultation uplabdh nahi hai (video consultation future mein shuru karne ki planning hai). Aate samay apni purani prescriptions, test reports aur chal rahi dawaon ki list zaroor saath laayein. Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Gambhir emergency mein seedha najdeeki hospital jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Hajipur &amp; Aas-Paas Se Aane Wale Mareezon Ke Liye Margdarshan</h2>
+            <p>Agar aap Hajipur ke bahar — jaise Mahua, Lalganj, Bidupur, Raghopur, Desri ya Sonpur — se aa rahe hain, to ghar se nikalne se pehle +91 91355 34991 par call ya WhatsApp karke confirm zaroor kar lein ki us din doctor sahab uplabdh hain aur aapko kis samay aana hai. Clinic SDO Road par Veterinary Hospital ke bilkul saamne hai, isliye auto ya personal gaadi se pahunchna behad aasan hai. On-site parking ki suvidha uplabdh hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Clinic Timing, Fees aur Payment Summary</h2>
+            <p>Clinic Monday se Saturday, subah 10:00 baje se shaam 6:00 baje tak khula rehta hai (Sunday band; koi fixed lunch break nahi). Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Payment Cash, UPI/GPay, Card aur NFC se kar sakte hain.</p>
+          </article>
 
           <section class="article-card" data-reveal>
             <h2>Aksar Poochhe Jaane Wale Sawal (FAQ)</h2>
@@ -230,11 +295,41 @@
                   <p>Haan, clinic par on-site parking aur wheelchair-accessible entrance uplabdh hai.</p>
                 </div>
               </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">04</span>
+                  <span class="faq-q-text">Clinic par parking aur wheelchair ki suvidha hai kya?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Haan, clinic par on-site parking, wheelchair-accessible entrance aur patient restroom uplabdh hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">05</span>
+                  <span class="faq-q-text">Clinic mein payment ke kaun-se options chalte hain?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Cash, UPI / Google Pay, Debit Card, Credit Card aur NFC (Tap &amp; Pay) sabhi uplabdh hain.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">06</span>
+                  <span class="faq-q-text">Kya clinic dopahar mein lunch ke liye band hota hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Nahi, koi fixed lunch break nahi hai. Clinic Mon–Sat 10 AM–6 PM lagatar khula rehta hai.</p>
+                </div>
+              </details>
             </div>
           </section>
 
-          <nav class="internal-links-box" aria-label="Related Clinic Pages" data-reveal>
-            <h2>Zaroori Links (Related Pages)</h2>
+          <nav class="internal-links-box" aria-label="Related Pages" data-reveal>
+            <h2>Related Pages / Aur Jaankari</h2>
             <div class="internal-links-grid">
               <a href="/book-appointment" class="internal-link-pill">Appointment book karein →</a>
               <a href="/fees-and-timing" class="internal-link-pill">Fees aur timing →</a>
@@ -263,9 +358,9 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Unified Footer (All 12 Subpages) -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__grid footer__grid--5col">
       <div class="footer__brand">
         <div class="footer__brand-head">
           <img src="/assets/images/logo.png" alt="Kumar Clinic Logo" width="52" height="52" class="footer__logo" />
@@ -277,6 +372,24 @@
         <p class="footer__desc">
           Specialist care in Diabetes Management, Cardiology, Blood Pressure, Chest &amp; Pulmonary Care, ECG, and General Medicine in Hajipur, Bihar.
         </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <div class="footer__quick-links">
+          <a href="/best-physician-in-hajipur">Best Physician</a>
+          <a href="/general-physician-hajipur">General Physician</a>
+          <a href="/diabetes-doctor-hajipur">Diabetes</a>
+          <a href="/heart-bp-doctor-hajipur">Heart &amp; BP</a>
+          <a href="/chest-doctor-hajipur">Chest</a>
+          <a href="/thyroid-doctor-hajipur">Thyroid</a>
+          <a href="/fever-health-checkup-hajipur">Fever &amp; Checkup</a>
+          <a href="/book-appointment">Book Appointment</a>
+          <a href="/fees-and-timing">Fees &amp; Timing</a>
+          <a href="/about-dr-vijay-kumar">About</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact</a>
+        </div>
       </div>
 
       <div class="footer__col">
@@ -320,16 +433,23 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bar & Desktop Floating WhatsApp -->
+  <!-- 3-Button Sticky Mobile Bar & Desktop Floating WhatsApp -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">Call Now</a>
-    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">WhatsApp</a>
+    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="/book-appointment" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--book">
+      <span>Book</span>
+    </a>
   </div>
 
   <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp with Kumar Clinic">
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="/script.js?v=4" defer></script>
+  <script src="/script.js?v=5" defer></script>
 </body>
 </html>

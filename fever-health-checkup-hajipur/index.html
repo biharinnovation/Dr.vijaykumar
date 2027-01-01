@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 
   <script type="application/ld+json">
 {
@@ -86,6 +86,38 @@
         "@type": "Answer",
         "text": "Sugar/lipid ke liye 8–10 ghante khaali pet. Appointment par confirm kar lein."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya bina test karaye bhi general checkup ke liye aa sakte hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, pehle doctor ko dikhakar checkup karayein; zaroorat padne par hi sahi aur zaroori tests ki salah di jayegi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya bacchon ke bukhar ka ilaaj bhi yahan hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, clinic mein bacchon aur badon dono ka ilaaj hota hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Consultation fees aur follow-up kitne din ka hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consultation fees ₹600 hai aur 1 mahine (30 din) tak follow-up muft hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Appointment ke liye kaise call karein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mon–Sat, 10 AM–6 PM ke beech +91 91355 34991 par call ya WhatsApp karein."
+      }
     }
   ]
 }
@@ -124,12 +156,29 @@
       </a>
 
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
-        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
-        <a href="/#services" class="navbar__link">Services</a>
-        <a href="/#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
+        <a href="/" class="navbar__link">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Services</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="/best-physician-in-hajipur" class="nav-dropdown__item" role="menuitem">Best Physician in Hajipur</a>
+            <a href="/general-physician-hajipur" class="nav-dropdown__item" role="menuitem">General Physician</a>
+            <a href="/diabetes-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Diabetes Doctor</a>
+            <a href="/heart-bp-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Heart &amp; BP Doctor</a>
+            <a href="/chest-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Chest Doctor</a>
+            <a href="/thyroid-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Thyroid Doctor</a>
+            <a href="/fever-health-checkup-hajipur" class="nav-dropdown__item" role="menuitem">Fever &amp; Health Checkup</a>
+          </div>
+        </div>
         <a href="/fees-and-timing" class="navbar__link">Fees &amp; Timing</a>
+        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
         <a href="/faq" class="navbar__link">FAQ</a>
         <a href="/contact" class="navbar__link">Contact</a>
+        <a href="/book-appointment" class="navbar__book-btn">Book Appointment</a>
       </nav>
 
       <div class="navbar__actions">
@@ -144,12 +193,12 @@
   </header>
 
   <main>
-    <!-- Page Hero + Breadcrumb + Top CTA -->
+    <!-- Page Hero + Visible Breadcrumb + Top CTA -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
+          <span aria-hidden="true">&gt;</span>
           <span>Fever Doctor aur Health Checkup in Hajipur</span>
         </nav>
 
@@ -188,6 +237,26 @@
             <h2>Appointment Lein</h2>
             <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Samay: Mon–Sat 10 AM–6 PM, Sunday band. Call/WhatsApp: <strong>+91 91355 34991</strong>.</p>
           </article>
+          <article class="article-card" data-reveal>
+            <h2>Bukhar aur Health Checkup — Kab Doctor Se Milein?</h2>
+            <p>2–3 din se zyada rehne wala bukhar, thand lagkar bukhar aana, tez sar dard, sharir tootna, ulti-dast, peshab mein jalan ya khansi ke saath bukhar hone par khud se antibiotic ya painkiller lene ke bajay doctor ki jaanch zaroori hai. Saath hi 30–35 saal ki umar ke baad saal mein kam se kam ek baar BP, sugar, thyroid, lipid aur liver-kidney ka preventive health checkup karana chahiye.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Jaanch Mein Kya Hota Hai aur Step-by-Step Ilaaj</h2>
+            <p>Consultation mein temperature, pulse, BP, throat aur chest ki jaanch hoti hai. Zaroorat hone par hi malaria, typhoid, dengue, CBC ya urine jaisi sahi jaanch likhi jaati hai. Prevention checkup mein pichhle reports aur parivar ki medical history dekhkar zaroori tests ki salah di jaati hai. Sahi dawa ke saath pani, ORS aur halka bhojan bataya jaata hai, aur 1 mahine ke andar muft follow-up mein recovery check ki jaati hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Bacchon-Badon Ka Checkup, Fees aur Emergency Advice</h2>
+            <p>Kumar Clinic mein bacchon aur badon dono ka bukhar aur health checkup hota hai. Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Samay: Mon–Sat 10 AM–6 PM (Sunday band). Agar bukhar ke saath behoshi, jhatke (fits), tez saans phoolna ya bahut kamzori ho to turant najdeeki hospital emergency jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Preventive Health Checkup Mein Kin Tests Par Dhyaan Dein?</h2>
+            <p>Routine preventive health checkup ka matlab sirf mehnge packages karwana nahi hai, balki aapki umar, wazan, lifestyle aur parivar ki bimariyon ke hisaab se sahi tests chunna hai. Aam taur par CBC, fasting/PP blood sugar, HbA1c, lipid profile, liver function (LFT), kidney function (KFT), thyroid (TSH) aur zaroorat par ECG ki jaanch ki jaati hai. Kumar Clinic mein doctor sahab pehle aapki history sunte hain aur tabhi zaroori tests batate hain. Clinic par samay-samay par Free Sugar, HbA1c, Thyroid, PFT aur Liver FibroScan camps bhi lagte hain. Emergency lakshanon mein turant hospital jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Seasonal Bukhar, Dengue-Typhoid Savdhani aur Hydration</h2>
+            <p>Baarish aur mausam badalne ke dauran viral fever, dengue, malaria aur typhoid ke mamle badh jaate hain. Bukhar aane par khud se bar-bar antibiotic ya painkiller lene se liver aur kidney par bura asar pad sakta hai. Paryapt pani, ORS, nariyal pani aur halka khana lein, aur 2 din se zyada bukhar rehne par Kumar Clinic mein doctor se jaanch karayein. Emergency lakshanon mein turant hospital jayein.</p>
+          </article>
 
           <section class="article-card" data-reveal>
             <h2>Aksar Poochhe Jaane Wale Sawal (FAQ)</h2>
@@ -212,11 +281,51 @@
                   <p>Sugar/lipid ke liye 8–10 ghante khaali pet. Appointment par confirm kar lein.</p>
                 </div>
               </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">03</span>
+                  <span class="faq-q-text">Kya bina test karaye bhi general checkup ke liye aa sakte hain?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Haan, pehle doctor ko dikhakar checkup karayein; zaroorat padne par hi sahi aur zaroori tests ki salah di jayegi.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">04</span>
+                  <span class="faq-q-text">Kya bacchon ke bukhar ka ilaaj bhi yahan hota hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Haan, clinic mein bacchon aur badon dono ka ilaaj hota hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">05</span>
+                  <span class="faq-q-text">Consultation fees aur follow-up kitne din ka hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Consultation fees ₹600 hai aur 1 mahine (30 din) tak follow-up muft hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">06</span>
+                  <span class="faq-q-text">Appointment ke liye kaise call karein?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Mon–Sat, 10 AM–6 PM ke beech +91 91355 34991 par call ya WhatsApp karein.</p>
+                </div>
+              </details>
             </div>
           </section>
 
-          <nav class="internal-links-box" aria-label="Related Clinic Pages" data-reveal>
-            <h2>Zaroori Links (Related Pages)</h2>
+          <nav class="internal-links-box" aria-label="Related Pages" data-reveal>
+            <h2>Related Pages / Aur Jaankari</h2>
             <div class="internal-links-grid">
               <a href="/general-physician-hajipur" class="internal-link-pill">General physician Hajipur →</a>
               <a href="/book-appointment" class="internal-link-pill">Appointment book karein →</a>
@@ -245,9 +354,9 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Unified Footer (All 12 Subpages) -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__grid footer__grid--5col">
       <div class="footer__brand">
         <div class="footer__brand-head">
           <img src="/assets/images/logo.png" alt="Kumar Clinic Logo" width="52" height="52" class="footer__logo" />
@@ -259,6 +368,24 @@
         <p class="footer__desc">
           Specialist care in Diabetes Management, Cardiology, Blood Pressure, Chest &amp; Pulmonary Care, ECG, and General Medicine in Hajipur, Bihar.
         </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <div class="footer__quick-links">
+          <a href="/best-physician-in-hajipur">Best Physician</a>
+          <a href="/general-physician-hajipur">General Physician</a>
+          <a href="/diabetes-doctor-hajipur">Diabetes</a>
+          <a href="/heart-bp-doctor-hajipur">Heart &amp; BP</a>
+          <a href="/chest-doctor-hajipur">Chest</a>
+          <a href="/thyroid-doctor-hajipur">Thyroid</a>
+          <a href="/fever-health-checkup-hajipur">Fever &amp; Checkup</a>
+          <a href="/book-appointment">Book Appointment</a>
+          <a href="/fees-and-timing">Fees &amp; Timing</a>
+          <a href="/about-dr-vijay-kumar">About</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact</a>
+        </div>
       </div>
 
       <div class="footer__col">
@@ -302,16 +429,23 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bar & Desktop Floating WhatsApp -->
+  <!-- 3-Button Sticky Mobile Bar & Desktop Floating WhatsApp -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">Call Now</a>
-    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">WhatsApp</a>
+    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="/book-appointment" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--book">
+      <span>Book</span>
+    </a>
   </div>
 
   <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp with Kumar Clinic">
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="/script.js?v=4" defer></script>
+  <script src="/script.js?v=5" defer></script>
 </body>
 </html>

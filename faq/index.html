@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 
   <script type="application/ld+json">
 {
@@ -118,6 +118,22 @@
         "@type": "Answer",
         "text": "Nazdeeki hospital emergency jayein ya 108/112 call karein."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Dr. Vijay Kumar ki degree aur certification kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dr. Vijay Kumar ki degree M.B.B.S (DMCH), DIP Cardio (RCP UK), aur DIP Diabetic (RCP UK) hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya clinic mein bacchon aur badon dono ka ilaaj hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, clinic mein bacchon aur badon dono ka ilaaj hota hai."
+      }
     }
   ]
 }
@@ -156,12 +172,29 @@
       </a>
 
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
-        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
-        <a href="/#services" class="navbar__link">Services</a>
-        <a href="/#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
+        <a href="/" class="navbar__link">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Services</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="/best-physician-in-hajipur" class="nav-dropdown__item" role="menuitem">Best Physician in Hajipur</a>
+            <a href="/general-physician-hajipur" class="nav-dropdown__item" role="menuitem">General Physician</a>
+            <a href="/diabetes-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Diabetes Doctor</a>
+            <a href="/heart-bp-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Heart &amp; BP Doctor</a>
+            <a href="/chest-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Chest Doctor</a>
+            <a href="/thyroid-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Thyroid Doctor</a>
+            <a href="/fever-health-checkup-hajipur" class="nav-dropdown__item" role="menuitem">Fever &amp; Health Checkup</a>
+          </div>
+        </div>
         <a href="/fees-and-timing" class="navbar__link">Fees &amp; Timing</a>
+        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
         <a href="/faq" class="navbar__link">FAQ</a>
         <a href="/contact" class="navbar__link">Contact</a>
+        <a href="/book-appointment" class="navbar__book-btn">Book Appointment</a>
       </nav>
 
       <div class="navbar__actions">
@@ -176,12 +209,12 @@
   </header>
 
   <main>
-    <!-- Page Hero + Breadcrumb + Top CTA -->
+    <!-- Page Hero + Visible Breadcrumb + Top CTA -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
+          <span aria-hidden="true">&gt;</span>
           <span>Aam Sawal-Jawab (FAQ) — Kumar Clinic, Hajipur</span>
         </nav>
 
@@ -215,6 +248,26 @@
           <article class="article-card" data-reveal>
             <h2>Appointment Lein</h2>
             <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Samay: Mon–Sat 10 AM–6 PM, Sunday band. Call/WhatsApp: <strong>+91 91355 34991</strong>.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Clinic Timing, Fees aur Booking Ke Niyam</h2>
+            <p>Kumar Clinic (Dr. Vijay Kumar), SDO Road, Opposite Veterinary Hospital, Hajipur 844101 mein sthit hai. Clinic Monday se Saturday, subah 10:00 baje se shaam 6:00 baje tak khula rehta hai (Sunday band; koi fixed lunch break nahi). Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Appointment book karne ke liye +91 91355 34991 par call ya WhatsApp karein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Kya-Kya Ilaaj, Free Health Camps aur Suvidhayein Hain?</h2>
+            <p>Clinic mein diabetes (sugar), high BP, heart risk aur ECG, asthma/COPD/khansi, thyroid, cholesterol, fatty liver, bukhar aur bacchon-badon dono ke general checkup ki suvidha hai. Iske alawa samay-samay par Free Health Camps (PFT, Thyroid, Blood Sugar, HbA1c, Liver FibroScan aur Diet Counselling) lagte hain. Clinic par parking, wheelchair access aur Cash/UPI/Card/NFC payment uplabdh hai. Emergency mein turant hospital jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Appointment Booking aur Clinic Visit Se Judi Khaas Baatein</h2>
+            <p>Kumar Clinic par aane se pehle +91 91355 34991 par call ya WhatsApp karke apna samay confirm karna behtar rehta hai, kyunki yahan appointment system lagu hai. Aate samay apni purani medical file, pichhle 3–6 mahine ki blood/thyroid/sugar reports, ECG aur sabhi chal rahi dawaon ke patte saath laayein. Clinic mein abhi home visit ya online video consultation uplabdh nahi hai (future mein video call ki planning hai). Clinic SDO Road par Veterinary Hospital ke saamne sthit hai, jahan parking aur wheelchair access uplabdh hai. Emergency sthiti mein turant najdeeki hospital jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Dr. Vijay Kumar aur Kumar Clinic Ke Baare Mein Zaroori Saanket</h2>
+            <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur 844101 mein M.B.B.S (DMCH), DIP Cardio (RCP UK), DIP Diabetic (RCP UK) certified Dr. Vijay Kumar dwara sanchalit hai. Yahan diabetes, heart/BP, ECG, asthma/COPD, thyroid, cholesterol, fatty liver, bukhar aur bacchon-badon dono ke general checkup ki suvidha hai. Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai. Mon–Sat 10 AM–6 PM (no fixed lunch break, Sun closed). Appointment ke liye +91 91355 34991 par call ya WhatsApp karein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Clinic Facilities, Payment aur Emergency Guide</h2>
+            <p>Kumar Clinic par on-site parking, wheelchair-accessible entrance aur saaf patient restroom uplabdh hai. Payment ke liye aap Cash, UPI / Google Pay, Debit Card, Credit Card aur NFC (Tap &amp; Pay) ka istemal kar sakte hain. Yaad rakhein, clinic par abhi home visit ya online video consultation uplabdh nahi hai (video call future mein shuru karne ki planning hai). Phone calls sirf clinic hours (Mon–Sat, 10 AM–6 PM) mein hi answer ki jaati hain; Sunday clinic band rehta hai. Agar kisi mareez ko tez seene ka dard, saans lene mein gambhir takleef ya behoshi ho, to bilkul intezaar na karein aur turant najdeeki hospital ke emergency mein jayein.</p>
           </article>
 
           <section class="article-card" data-reveal>
@@ -280,11 +333,31 @@
                   <p>Nazdeeki hospital emergency jayein ya 108/112 call karein.</p>
                 </div>
               </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">07</span>
+                  <span class="faq-q-text">Dr. Vijay Kumar ki degree aur certification kya hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Dr. Vijay Kumar ki degree M.B.B.S (DMCH), DIP Cardio (RCP UK), aur DIP Diabetic (RCP UK) hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">08</span>
+                  <span class="faq-q-text">Kya clinic mein bacchon aur badon dono ka ilaaj hota hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Haan, clinic mein bacchon aur badon dono ka ilaaj hota hai.</p>
+                </div>
+              </details>
             </div>
           </section>
 
-          <nav class="internal-links-box" aria-label="Related Clinic Pages" data-reveal>
-            <h2>Zaroori Links (Related Pages)</h2>
+          <nav class="internal-links-box" aria-label="Related Pages" data-reveal>
+            <h2>Related Pages / Aur Jaankari</h2>
             <div class="internal-links-grid">
               <a href="/book-appointment" class="internal-link-pill">Appointment book karein →</a>
               <a href="/contact" class="internal-link-pill">Contact →</a>
@@ -313,9 +386,9 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Unified Footer (All 12 Subpages) -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__grid footer__grid--5col">
       <div class="footer__brand">
         <div class="footer__brand-head">
           <img src="/assets/images/logo.png" alt="Kumar Clinic Logo" width="52" height="52" class="footer__logo" />
@@ -327,6 +400,24 @@
         <p class="footer__desc">
           Specialist care in Diabetes Management, Cardiology, Blood Pressure, Chest &amp; Pulmonary Care, ECG, and General Medicine in Hajipur, Bihar.
         </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <div class="footer__quick-links">
+          <a href="/best-physician-in-hajipur">Best Physician</a>
+          <a href="/general-physician-hajipur">General Physician</a>
+          <a href="/diabetes-doctor-hajipur">Diabetes</a>
+          <a href="/heart-bp-doctor-hajipur">Heart &amp; BP</a>
+          <a href="/chest-doctor-hajipur">Chest</a>
+          <a href="/thyroid-doctor-hajipur">Thyroid</a>
+          <a href="/fever-health-checkup-hajipur">Fever &amp; Checkup</a>
+          <a href="/book-appointment">Book Appointment</a>
+          <a href="/fees-and-timing">Fees &amp; Timing</a>
+          <a href="/about-dr-vijay-kumar">About</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact</a>
+        </div>
       </div>
 
       <div class="footer__col">
@@ -370,16 +461,23 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bar & Desktop Floating WhatsApp -->
+  <!-- 3-Button Sticky Mobile Bar & Desktop Floating WhatsApp -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">Call Now</a>
-    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">WhatsApp</a>
+    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="/book-appointment" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--book">
+      <span>Book</span>
+    </a>
   </div>
 
   <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp with Kumar Clinic">
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="/script.js?v=4" defer></script>
+  <script src="/script.js?v=5" defer></script>
 </body>
 </html>

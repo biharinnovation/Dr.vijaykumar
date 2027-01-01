@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 
   <script type="application/ld+json">
 {
@@ -94,6 +94,30 @@
         "@type": "Answer",
         "text": "Aam taur par 1–3 mahine me HbA1c ke saath, lekin ye aapki report par nirbhar hai."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Diabetes ke liye Dr. Vijay Kumar ke paas kya vishesh training hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dr. Vijay Kumar ke paas M.B.B.S (DMCH) ke saath DIP Diabetic (RCP UK) aur DIP Cardio (RCP UK) ki certification hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya clinic mein Free Sugar ya HbA1c camp lagta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, Kumar Clinic par samay-samay par Free Blood Sugar aur Free HbA1c Test Camps lagte hain. Agli camp ki date jaanne ke liye +91 91355 34991 par call ya WhatsApp karein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Diabetes consultation ki fees aur follow-up kitne din ka hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai."
+      }
     }
   ]
 }
@@ -132,12 +156,29 @@
       </a>
 
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
-        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
-        <a href="/#services" class="navbar__link">Services</a>
-        <a href="/#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
+        <a href="/" class="navbar__link">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Services</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="/best-physician-in-hajipur" class="nav-dropdown__item" role="menuitem">Best Physician in Hajipur</a>
+            <a href="/general-physician-hajipur" class="nav-dropdown__item" role="menuitem">General Physician</a>
+            <a href="/diabetes-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Diabetes Doctor</a>
+            <a href="/heart-bp-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Heart &amp; BP Doctor</a>
+            <a href="/chest-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Chest Doctor</a>
+            <a href="/thyroid-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Thyroid Doctor</a>
+            <a href="/fever-health-checkup-hajipur" class="nav-dropdown__item" role="menuitem">Fever &amp; Health Checkup</a>
+          </div>
+        </div>
         <a href="/fees-and-timing" class="navbar__link">Fees &amp; Timing</a>
+        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
         <a href="/faq" class="navbar__link">FAQ</a>
         <a href="/contact" class="navbar__link">Contact</a>
+        <a href="/book-appointment" class="navbar__book-btn">Book Appointment</a>
       </nav>
 
       <div class="navbar__actions">
@@ -152,12 +193,12 @@
   </header>
 
   <main>
-    <!-- Page Hero + Breadcrumb + Top CTA -->
+    <!-- Page Hero + Visible Breadcrumb + Top CTA -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
+          <span aria-hidden="true">&gt;</span>
           <span>Diabetes Doctor in Hajipur — Sugar Control ka Sahi Plan</span>
         </nav>
 
@@ -196,6 +237,22 @@
             <h2>Appointment Lein</h2>
             <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Samay: Mon–Sat 10 AM–6 PM, Sunday band. Call/WhatsApp: <strong>+91 91355 34991</strong>.</p>
           </article>
+          <article class="article-card" data-reveal>
+            <h2>Diabetes Ke Lakshan — Kab Jaanch Karani Chahiye?</h2>
+            <p>Bar-bar pyas lagna, raat mein kai baar peshab aana, bina kaaran wazan ghatna, bahut zyada thakan rehna, haath-pair mein jhunjhuni ya sunn-pan (neuropathy), ghav bharne mein der lagna aur aankhon mein dhundhlapan diabetes ke aam lakshan hain. Kai logon mein Type 2 diabetes bina kisi bade lakshan ke bhi badh sakti hai, isliye 35 saal ke baad ya parivar mein sugar ka itihas hone par niyamit jaanch zaroori hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Jaanch, HbA1c aur Step-by-Step Sugar Control</h2>
+            <p>Kumar Clinic mein Dr. Vijay Kumar (DIP Diabetic, RCP UK) Type 1, Type 2 aur gestational diabetes ke mareezon ka systematic mulyankan karte hain. Jaanch mein fasting/PP blood sugar, HbA1c (pichhle 3 mahine ka average), kidney function, lipid profile aur BP/neuropathy check shamil rehta hai. Step-by-step plan mein sahi dawa ya insulin ki matra tay karna, hypoglycemia (sugar low hone) se bachav samjhana aur 1 mahine ke muft follow-up mein sugar chart ki samiksha karna shamil hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Indian Khaan-Paan, Free Sugar/HbA1c Camps aur Fees</h2>
+            <p>Sugar control mein dawa ke saath rozana ka khaan-paan sabse zaroori hai — chawal-roti ki santulit matra, hari sabziyan, fiber, kam tel-meetha aur roz 30 minute tez chalna faydemand hota hai. Clinic par samay-samay par Free Blood Sugar aur Free HbA1c Health Camps bhi lagte hain. Consultation fees ₹600 hai (1 mahine tak follow-up muft), samay Mon–Sat 10 AM–6 PM. Sugar bahut high/low hone par behoshi aaye to turant hospital emergency jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Diabetes Complications Se Bachav aur Niyamit Follow-Up</h2>
+            <p>Lambe samay tak sugar badhe rehne se aankhon (retinopathy), kidney (nephropathy), nason (neuropathy) aur dil par asar pad sakta hai. Isliye sirf ek baar blood sugar check karana kaafi nahi hota — har 3 mahine mein HbA1c, saal mein ek baar kidney/lipid/eye checkup aur rozana pairon ki dekhbhal zaroori hai. Kumar Clinic mein Dr. Vijay Kumar aapko sugar chart banana, sahi samay par dawa/insulin lena aur hypo (low sugar) ke lakshanon ko pehchanna sikhate hain. 1 mahine tak follow-up muft hone se mareez aasani se apni reports dikhakar dose adjust kara sakte hain.</p>
+          </article>
 
           <section class="article-card" data-reveal>
             <h2>Aksar Poochhe Jaane Wale Sawal (FAQ)</h2>
@@ -230,11 +287,41 @@
                   <p>Aam taur par 1–3 mahine me HbA1c ke saath, lekin ye aapki report par nirbhar hai.</p>
                 </div>
               </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">04</span>
+                  <span class="faq-q-text">Diabetes ke liye Dr. Vijay Kumar ke paas kya vishesh training hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Dr. Vijay Kumar ke paas M.B.B.S (DMCH) ke saath DIP Diabetic (RCP UK) aur DIP Cardio (RCP UK) ki certification hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">05</span>
+                  <span class="faq-q-text">Kya clinic mein Free Sugar ya HbA1c camp lagta hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Haan, Kumar Clinic par samay-samay par Free Blood Sugar aur Free HbA1c Test Camps lagte hain. Agli camp ki date jaanne ke liye +91 91355 34991 par call ya WhatsApp karein.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">06</span>
+                  <span class="faq-q-text">Diabetes consultation ki fees aur follow-up kitne din ka hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Consultation fees ₹600 hai aur 1 mahine tak follow-up muft hai.</p>
+                </div>
+              </details>
             </div>
           </section>
 
-          <nav class="internal-links-box" aria-label="Related Clinic Pages" data-reveal>
-            <h2>Zaroori Links (Related Pages)</h2>
+          <nav class="internal-links-box" aria-label="Related Pages" data-reveal>
+            <h2>Related Pages / Aur Jaankari</h2>
             <div class="internal-links-grid">
               <a href="/general-physician-hajipur" class="internal-link-pill">General physician Hajipur →</a>
               <a href="/thyroid-doctor-hajipur" class="internal-link-pill">Thyroid aur lifestyle doctor →</a>
@@ -264,9 +351,9 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Unified Footer (All 12 Subpages) -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__grid footer__grid--5col">
       <div class="footer__brand">
         <div class="footer__brand-head">
           <img src="/assets/images/logo.png" alt="Kumar Clinic Logo" width="52" height="52" class="footer__logo" />
@@ -278,6 +365,24 @@
         <p class="footer__desc">
           Specialist care in Diabetes Management, Cardiology, Blood Pressure, Chest &amp; Pulmonary Care, ECG, and General Medicine in Hajipur, Bihar.
         </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <div class="footer__quick-links">
+          <a href="/best-physician-in-hajipur">Best Physician</a>
+          <a href="/general-physician-hajipur">General Physician</a>
+          <a href="/diabetes-doctor-hajipur">Diabetes</a>
+          <a href="/heart-bp-doctor-hajipur">Heart &amp; BP</a>
+          <a href="/chest-doctor-hajipur">Chest</a>
+          <a href="/thyroid-doctor-hajipur">Thyroid</a>
+          <a href="/fever-health-checkup-hajipur">Fever &amp; Checkup</a>
+          <a href="/book-appointment">Book Appointment</a>
+          <a href="/fees-and-timing">Fees &amp; Timing</a>
+          <a href="/about-dr-vijay-kumar">About</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact</a>
+        </div>
       </div>
 
       <div class="footer__col">
@@ -321,16 +426,23 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bar & Desktop Floating WhatsApp -->
+  <!-- 3-Button Sticky Mobile Bar & Desktop Floating WhatsApp -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">Call Now</a>
-    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">WhatsApp</a>
+    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="/book-appointment" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--book">
+      <span>Book</span>
+    </a>
   </div>
 
   <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp with Kumar Clinic">
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="/script.js?v=4" defer></script>
+  <script src="/script.js?v=5" defer></script>
 </body>
 </html>

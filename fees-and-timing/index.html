@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 
   <script type="application/ld+json">
 {
@@ -86,6 +86,38 @@
         "@type": "Answer",
         "text": "Pehli consultation ke baad 1 mahine (30 din) tak follow-up muft hai; iske baad naya consultation lagu hota hai."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Consultation fees kitni hai aur follow-up kab tak free hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consultation fees ₹600 hai aur 1 mahine (30 din) tak follow-up muft hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ECG ya anya tests ke charges kitne hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ECG aur anya tests ke charges clinic par aakar ya clinic hours mein +91 91355 34991 par call karke pata chalenge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya clinic dopahar mein lunch ke liye band rehta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, koi fixed lunch break nahi hai. Mon–Sat 10 AM–6 PM ke dauran clinic chalta rehta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya online video call ya home visit ki alag fees hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abhi online video consultation aur home visit uplabdh nahi hai (video call future mein shuru karne ki planning hai)."
+      }
     }
   ]
 }
@@ -124,12 +156,29 @@
       </a>
 
       <nav class="navbar__nav" id="navMenu" aria-label="Primary Navigation">
-        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
-        <a href="/#services" class="navbar__link">Services</a>
-        <a href="/#free-camps" class="navbar__link navbar__link--camps">Free Camps</a>
+        <a href="/" class="navbar__link">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Services</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="/best-physician-in-hajipur" class="nav-dropdown__item" role="menuitem">Best Physician in Hajipur</a>
+            <a href="/general-physician-hajipur" class="nav-dropdown__item" role="menuitem">General Physician</a>
+            <a href="/diabetes-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Diabetes Doctor</a>
+            <a href="/heart-bp-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Heart &amp; BP Doctor</a>
+            <a href="/chest-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Chest Doctor</a>
+            <a href="/thyroid-doctor-hajipur" class="nav-dropdown__item" role="menuitem">Thyroid Doctor</a>
+            <a href="/fever-health-checkup-hajipur" class="nav-dropdown__item" role="menuitem">Fever &amp; Health Checkup</a>
+          </div>
+        </div>
         <a href="/fees-and-timing" class="navbar__link">Fees &amp; Timing</a>
+        <a href="/about-dr-vijay-kumar" class="navbar__link">About</a>
         <a href="/faq" class="navbar__link">FAQ</a>
         <a href="/contact" class="navbar__link">Contact</a>
+        <a href="/book-appointment" class="navbar__book-btn">Book Appointment</a>
       </nav>
 
       <div class="navbar__actions">
@@ -144,12 +193,12 @@
   </header>
 
   <main>
-    <!-- Page Hero + Breadcrumb + Top CTA -->
+    <!-- Page Hero + Visible Breadcrumb + Top CTA -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
+          <span aria-hidden="true">&gt;</span>
           <span>Doctor Fees aur Clinic Timing — Hajipur</span>
         </nav>
 
@@ -188,6 +237,30 @@
             <h2>Appointment Lein</h2>
             <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur, Bihar 844101. Samay: Mon–Sat 10 AM–6 PM, Sunday band. Call/WhatsApp: <strong>+91 91355 34991</strong>.</p>
           </article>
+          <article class="article-card" data-reveal>
+            <h2>Consultation Fees ₹600 aur 1-Month Free Follow-Up Policy</h2>
+            <p>Kumar Clinic mein pehli baar consultation dikhane ki fees ₹600 hai. Pehli visit ke baad 1 mahine (30 din) ke andar usi samasya ke follow-up aur test reports dikhane par koi alag consultation fee nahi lagti (1 mahine tak follow-up muft hai). 1 mahine ke baad ya kisi nayi samasya ke liye dobara consultation fee lagu hoti hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>ECG, Lab Tests aur Payment Options</h2>
+            <p>Clinic mein zaroorat padne par ECG test ki suvidha uplabdh hai. ECG aur anya blood/lab tests ke charges clinic par aakar ya +91 91355 34991 par call karke jaane ja sakte hain. Payment ke liye aap Cash, UPI / Google Pay, Debit Card, Credit Card ya NFC mobile payment ka istemal kar sakte hain — isliye sirf cash le jaana zaroori nahi hai.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Clinic Timing (Mon–Sat 10 AM–6 PM) aur Lunch Policy</h2>
+            <p>Clinic Monday se Saturday, subah 10:00 baje se shaam 6:00 baje tak khula rehta hai. Sunday ko clinic band rehta hai. Clinic mein koi fixed lunch break nahi hai — staff alternate way mein lunch karte hain aur doctor sahab beech mein jab mauka milta hai tab lunch kar lete hain. Phone calls clinic hours mein hi uthayi jaati hain. Emergency mein turant hospital jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Appointment Booking, Parking, Wheelchair Access aur Call Policy</h2>
+            <p>Kumar Clinic, SDO Road, Opposite Veterinary Hospital, Hajipur 844101 mein sthit hai. Clinic par on-site parking, wheelchair-accessible entrance aur patient restroom uplabdh hai. Clinic mein bacchon aur badon dono ka ilaaj hota hai. Appointment ke liye clinic hours (Mon–Sat, 10 AM–6 PM) mein +91 91355 34991 par call ya WhatsApp karein; Sunday clinic band rehta hai. Kripya anaavashyak ya baar-baar call karne se bachein, sirf sach mein urgent sthiti mein hi call karein. Agar kisi ko tez chest pain, saans rukna ya behoshi ho to turant najdeeki hospital emergency jayein.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Mareezon Ke Liye Fees aur Follow-Up Ki Paaradarshi Vyavastha</h2>
+            <p>Kumar Clinic mein fees aur follow-up ki vyavastha bilkul saaf aur paaradarshi rakhi gayi hai taaki mareez ko kisi tarah ka confusion na ho. ₹600 ki consultation fee mein pehli poori jaanch aur 1 mahine (30 din) tak ka muft follow-up shamil hai. Isse mareez bina kisi atirikt kharch ke apni blood reports, sugar/BP chart ya ECG dikhakar dawa adjust kara sakte hain. Payment ke liye Cash, UPI/GPay, Card aur NFC sabhi uplabdh hain.</p>
+          </article>
+          <article class="article-card" data-reveal>
+            <h2>Samay Par Pahunchne aur Purani Reports Laane Ki Salah</h2>
+            <p>Appointment ke din apne slot se 10–15 minute pehle pahunchein aur pichhli prescriptions, sugar/BP log aur sabhi blood reports saath laayein. Isse doctor ko aapki sthiti samajhne aur sahi salah dene mein aasani hoti hai.</p>
+          </article>
 
           <section class="article-card" data-reveal>
             <h2>Aksar Poochhe Jaane Wale Sawal (FAQ)</h2>
@@ -212,11 +285,51 @@
                   <p>Pehli consultation ke baad 1 mahine (30 din) tak follow-up muft hai; iske baad naya consultation lagu hota hai.</p>
                 </div>
               </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">03</span>
+                  <span class="faq-q-text">Consultation fees kitni hai aur follow-up kab tak free hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Consultation fees ₹600 hai aur 1 mahine (30 din) tak follow-up muft hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">04</span>
+                  <span class="faq-q-text">ECG ya anya tests ke charges kitne hain?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>ECG aur anya tests ke charges clinic par aakar ya clinic hours mein +91 91355 34991 par call karke pata chalenge.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">05</span>
+                  <span class="faq-q-text">Kya clinic dopahar mein lunch ke liye band rehta hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Nahi, koi fixed lunch break nahi hai. Mon–Sat 10 AM–6 PM ke dauran clinic chalta rehta hai.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span class="faq-num">06</span>
+                  <span class="faq-q-text">Kya online video call ya home visit ki alag fees hai?</span>
+                  <span class="faq-chevron" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Abhi online video consultation aur home visit uplabdh nahi hai (video call future mein shuru karne ki planning hai).</p>
+                </div>
+              </details>
             </div>
           </section>
 
-          <nav class="internal-links-box" aria-label="Related Clinic Pages" data-reveal>
-            <h2>Zaroori Links (Related Pages)</h2>
+          <nav class="internal-links-box" aria-label="Related Pages" data-reveal>
+            <h2>Related Pages / Aur Jaankari</h2>
             <div class="internal-links-grid">
               <a href="/book-appointment" class="internal-link-pill">Appointment book karein →</a>
               <a href="/contact" class="internal-link-pill">Contact →</a>
@@ -244,9 +357,9 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Unified Footer (All 12 Subpages) -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__grid footer__grid--5col">
       <div class="footer__brand">
         <div class="footer__brand-head">
           <img src="/assets/images/logo.png" alt="Kumar Clinic Logo" width="52" height="52" class="footer__logo" />
@@ -258,6 +371,24 @@
         <p class="footer__desc">
           Specialist care in Diabetes Management, Cardiology, Blood Pressure, Chest &amp; Pulmonary Care, ECG, and General Medicine in Hajipur, Bihar.
         </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <div class="footer__quick-links">
+          <a href="/best-physician-in-hajipur">Best Physician</a>
+          <a href="/general-physician-hajipur">General Physician</a>
+          <a href="/diabetes-doctor-hajipur">Diabetes</a>
+          <a href="/heart-bp-doctor-hajipur">Heart &amp; BP</a>
+          <a href="/chest-doctor-hajipur">Chest</a>
+          <a href="/thyroid-doctor-hajipur">Thyroid</a>
+          <a href="/fever-health-checkup-hajipur">Fever &amp; Checkup</a>
+          <a href="/book-appointment">Book Appointment</a>
+          <a href="/fees-and-timing">Fees &amp; Timing</a>
+          <a href="/about-dr-vijay-kumar">About</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact</a>
+        </div>
       </div>
 
       <div class="footer__col">
@@ -301,16 +432,23 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bar & Desktop Floating WhatsApp -->
+  <!-- 3-Button Sticky Mobile Bar & Desktop Floating WhatsApp -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">Call Now</a>
-    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">WhatsApp</a>
+    <a href="tel:+919135534991" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--call">
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="/book-appointment" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--book">
+      <span>Book</span>
+    </a>
   </div>
 
   <a href="https://wa.me/919135534991" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp with Kumar Clinic">
     <span class="floating-wa__tooltip">WhatsApp Clinic</span>
   </a>
 
-  <script src="/script.js?v=4" defer></script>
+  <script src="/script.js?v=5" defer></script>
 </body>
 </html>
